@@ -1,5 +1,77 @@
 [
   {
+    "id": "wd-ocbc--job-OCBC-Hong-Kong-Assistant-Vice-President--Business-Compliance-JR00012533-1",
+    "title": "Assistant Vice President, Business Compliance",
+    "company": "OCBC",
+    "location": "OCBC Hong Kong",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [
+      "Compliance"
+    ],
+    "category": "Compliance",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Hong-Kong/Assistant-Vice-President--Business-Compliance_JR00012533-1",
+    "source": "workday",
+    "description": "Assistant Vice President, Business Compliance at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-ocbc--job-OCBC-Singapore-Solution-Architect---Risk---Compliance---VP-JR00010471",
+    "title": "Solution Architect – Risk & Compliance - VP",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [
+      "Compliance"
+    ],
+    "category": "Compliance",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Solution-Architect---Risk---Compliance---VP_JR00010471",
+    "source": "workday",
+    "description": "Solution Architect – Risk & Compliance - VP at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-ocbc--job-OCBC-Singapore-VP--AML-CFT-Advisory-Specialist-JR00009278",
+    "title": "AVP/VP, AML/CFT Advisory Specialist",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [
+      "AML"
+    ],
+    "category": "Compliance",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/VP--AML-CFT-Advisory-Specialist_JR00009278",
+    "source": "workday",
+    "description": "AVP/VP, AML/CFT Advisory Specialist at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-ocbc--job-OCBC-Singapore-Business-Compliance-Manager-JR00001754",
+    "title": "Business Compliance Manager",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [
+      "Compliance"
+    ],
+    "category": "Compliance",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Business-Compliance-Manager_JR00001754",
+    "source": "workday",
+    "description": "Business Compliance Manager at OCBC. Apply on the employer Workday careers page."
+  },
+  {
     "id": "wd-ocbc--job-BOS-Singapore-Client-Due-Diligence-Specialist-Manager---Onboarding--Manager",
     "title": "Client Due Diligence Specialist/Manager - Onboarding (Manager/AVP)",
     "company": "OCBC",
@@ -62,78 +134,6 @@
     "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/BOS-Singapore/Client-Due-Diligence-Manager---Onboarding-for-ASEAN--Manager-AVP-_JR00013366",
     "source": "workday",
     "description": "Client Due Diligence Specialist/Manager - Onboarding for ASEAN (Manager/AVP) at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Hong-Kong-Assistant-Vice-President--Business-Compliance-JR00012533-1",
-    "title": "Assistant Vice President, Business Compliance",
-    "company": "OCBC",
-    "location": "OCBC Hong Kong",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "Compliance"
-    ],
-    "category": "Compliance",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Hong-Kong/Assistant-Vice-President--Business-Compliance_JR00012533-1",
-    "source": "workday",
-    "description": "Assistant Vice President, Business Compliance at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Singapore-Solution-Architect---Risk---Compliance---VP-JR00010471",
-    "title": "Solution Architect – Risk & Compliance - VP",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "Compliance"
-    ],
-    "category": "Compliance",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Solution-Architect---Risk---Compliance---VP_JR00010471",
-    "source": "workday",
-    "description": "Solution Architect – Risk & Compliance - VP at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Singapore-VP--AML-CFT-Advisory-Specialist-JR00009278",
-    "title": "AVP/VP, AML/CFT Advisory Specialist",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "AML"
-    ],
-    "category": "Compliance",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/VP--AML-CFT-Advisory-Specialist_JR00009278",
-    "source": "workday",
-    "description": "AVP/VP, AML/CFT Advisory Specialist at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Singapore-Business-Compliance-Manager-JR00001754",
-    "title": "Business Compliance Manager",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "Compliance"
-    ],
-    "category": "Compliance",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Business-Compliance-Manager_JR00001754",
-    "source": "workday",
-    "description": "Business Compliance Manager at OCBC. Apply on the employer Workday careers page."
   },
   {
     "id": "gh-block-5514635008",
@@ -206,6 +206,22 @@
     "applyUrl": "https://jobs.smartrecruiters.com/Wise/744000167810509",
     "source": "smartrecruiters",
     "description": "APAC Regional Technical Compliance Lead at Wise. Apply on the employer SmartRecruiters page."
+  },
+  {
+    "id": "wd-dbs--job-DBS-Sydney-SVP--Senior-Credit-Risk-Manager--DBS-Australia--Sydney--WD91760",
+    "title": "SVP, Senior Credit Risk Manager, DBS Australia (Sydney)",
+    "company": "DBS",
+    "location": "DBS Sydney",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Compliance",
+    "applyUrl": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/DBS-Sydney/SVP--Senior-Credit-Risk-Manager--DBS-Australia--Sydney-_WD91760",
+    "source": "workday",
+    "description": "SVP, Senior Credit Risk Manager, DBS Australia (Sydney) at DBS. Apply on the employer Workday careers page."
   },
   {
     "id": "lever-nium-2b4e9ffb-097d-4a82-8483-b353364a8526",
@@ -761,7 +777,7 @@
       "AML"
     ],
     "category": "Compliance",
-    "applyUrl": "https://www.adzuna.sg/land/ad/6003833581?se=YrexZF778RGDYYfaVJH30w&utm_medium=api&utm_source=538ab1e3&v=CFF67F9D203E22D804E888820AA5F9AE0D49C57C",
+    "applyUrl": "https://www.adzuna.sg/land/ad/6003833581?se=8ktzoiX88RGdJM4AU0OIpg&utm_medium=api&utm_source=538ab1e3&v=CFF67F9D203E22D804E888820AA5F9AE0D49C57C",
     "source": "adzuna",
     "description": "WHO WE ARE: As Singapore's longest established bank, we have been dedicated to enabling individuals and businesses to achieve their aspirations since 1932. How? By taking the time to truly understand people. From there, we provide support, services, solutions, and career paths th"
   },
@@ -782,24 +798,6 @@
     "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8223060003",
     "source": "greenhouse",
     "description": "Senior Compliance Analyst, Special Investigations at OKX. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-okx-8200144003",
-    "title": "Senior Manager, Financial Crime Compliance QA",
-    "company": "OKX",
-    "location": "Kuala Lumpur, Malaysia",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-13",
-    "tags": [
-      "Compliance"
-    ],
-    "category": "Compliance",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8200144003",
-    "source": "greenhouse",
-    "description": "Senior Manager, Financial Crime Compliance QA at OKX. Apply directly on the employer career page."
   },
   {
     "id": "gh-straitsx-5077757101",
@@ -1102,22 +1100,22 @@
     "description": "Staff / Senior Engineer - Compliance, Account at OKX. Apply directly on the employer career page."
   },
   {
-    "id": "mcf-0dc44fc6def60134425d573f739ba821",
-    "title": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions - Senior Manager",
+    "id": "mcf-ae7ea40299effaa157e70a95904c4157",
+    "title": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions (Internal Audit and Risk) - Senior Consultant",
     "company": "PRICEWATERHOUSECOOPERS PROFESSIONAL SERVICES  PTE. LTD.",
     "location": "MARINA ONE EAST TOWER, STRAITS VIEW, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "S$8k - S$17k",
+    "salary": "S$5k - S$9k",
     "posted": "2026-12-07",
     "tags": [
       "Compliance"
     ],
     "category": "Compliance",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/accounting/asset-wealth-managed-services-risk-compliance-solutions-senior-manager-pricewaterhousecoopers-professional-services-0dc44fc6def60134425d573f739ba821",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/accounting/asset-wealth-managed-services-risk-compliance-solutions-senior-consultant-pricewaterhousecoopers-professional-services-ae7ea40299effaa157e70a95904c4157",
     "source": "mycareersfuture",
-    "description": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions - Senior Manager at PRICEWATERHOUSECOOPERS PROFESSIONAL SERVICES  PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions (Internal Audit and Risk) - Senior Consultant at PRICEWATERHOUSECOOPERS PROFESSIONAL SERVICES  PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-81d829a1007b28f5abb4c043a4a72237",
@@ -1138,22 +1136,22 @@
     "description": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions - Manager at PRICEWATERHOUSECOOPERS PROFESSIONAL SERVICES  PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-ae7ea40299effaa157e70a95904c4157",
-    "title": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions (Internal Audit and Risk) - Senior Consultant",
+    "id": "mcf-0dc44fc6def60134425d573f739ba821",
+    "title": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions - Senior Manager",
     "company": "PRICEWATERHOUSECOOPERS PROFESSIONAL SERVICES  PTE. LTD.",
     "location": "MARINA ONE EAST TOWER, STRAITS VIEW, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "S$5k - S$9k",
+    "salary": "S$8k - S$17k",
     "posted": "2026-12-07",
     "tags": [
       "Compliance"
     ],
     "category": "Compliance",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/accounting/asset-wealth-managed-services-risk-compliance-solutions-senior-consultant-pricewaterhousecoopers-professional-services-ae7ea40299effaa157e70a95904c4157",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/accounting/asset-wealth-managed-services-risk-compliance-solutions-senior-manager-pricewaterhousecoopers-professional-services-0dc44fc6def60134425d573f739ba821",
     "source": "mycareersfuture",
-    "description": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions (Internal Audit and Risk) - Senior Consultant at PRICEWATERHOUSECOOPERS PROFESSIONAL SERVICES  PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Asset & Wealth Managed Services (AWMS) - Risk & Compliance Solutions - Senior Manager at PRICEWATERHOUSECOOPERS PROFESSIONAL SERVICES  PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "adzuna-5990592310",
@@ -1518,41 +1516,218 @@
     "description": "Chief Compliance Officer – Crypto and Digital Assets Firm at BEATHCHAPMAN (PTE. LTD.) (MyCareersFuture Singapore)."
   },
   {
-    "id": "sr-Wise-744000162654724",
-    "title": "Product Compliance Manager - APAC Wise Platform",
-    "company": "Wise",
-    "location": "Singapore, , Singapore",
+    "id": "wd-dbs--job-Singapore---Central-SVP-ED--Credit-Risk-Manager--FI-NBFI--Risk-Management-G",
+    "title": "SVP/ED, Credit Risk Manager- FI Risk Management (FIRM), Risk Management Group",
+    "company": "DBS",
+    "location": "Singapore - Central",
     "region": "APAC",
     "type": "Permanent",
-    "level": "Senior",
+    "level": "Director",
     "salary": "Competitive",
-    "posted": "2026-11-20",
-    "tags": [
-      "Compliance"
-    ],
+    "posted": "2026-11-21",
+    "tags": [],
     "category": "Compliance",
-    "applyUrl": "https://jobs.smartrecruiters.com/Wise/744000162654724",
-    "source": "smartrecruiters",
-    "description": "Product Compliance Manager - APAC Wise Platform at Wise. Apply on the employer SmartRecruiters page."
+    "applyUrl": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---Central/SVP-ED--Credit-Risk-Manager--FI-NBFI--Risk-Management-Group_WD89048-2",
+    "source": "workday",
+    "description": "SVP/ED, Credit Risk Manager- FI Risk Management (FIRM), Risk Management Group at DBS. Apply on the employer Workday careers page."
   },
   {
-    "id": "sr-Wise-744000162654669",
-    "title": "AML Senior Product Compliance & Risk Manager - APAC",
-    "company": "Wise",
-    "location": "Singapore, , Singapore",
+    "id": "wd-ocbc--job-OCBC-Singapore-Senior-Engineer--API---Middleware-Development--Java---WSO2--",
+    "title": "Senior Engineer, API & Middleware Development (Java / WSO2)",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
     "salary": "Competitive",
-    "posted": "2026-11-20",
+    "posted": "2026-12-20",
     "tags": [
-      "AML",
-      "Compliance"
+      "Java"
     ],
-    "category": "Compliance",
-    "applyUrl": "https://jobs.smartrecruiters.com/Wise/744000162654669",
-    "source": "smartrecruiters",
-    "description": "AML Senior Product Compliance & Risk Manager - APAC at Wise. Apply on the employer SmartRecruiters page."
+    "category": "Engineering",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Senior-Engineer--API---Middleware-Development--Java---WSO2-_JR00010017",
+    "source": "workday",
+    "description": "Senior Engineer, API & Middleware Development (Java / WSO2) at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-ocbc--job-OCBC-Singapore-DevOps-Engineer--AVP--JR00010009",
+    "title": "DevOps Engineer (AVP)",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [
+      "Infra"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/DevOps-Engineer--AVP-_JR00010009",
+    "source": "workday",
+    "description": "DevOps Engineer (AVP) at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-ocbc--job-OCBC-Singapore-Software-Engineer---AVP-JR00012218",
+    "title": "Software Engineer - AVP",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Software-Engineer---AVP_JR00012218",
+    "source": "workday",
+    "description": "Software Engineer - AVP at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-ocbc--job-OCBC-Singapore-IT-Project-Manager--Payments---Vice-President-JR00009956",
+    "title": "IT Project Manager (Payments), Vice President",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/IT-Project-Manager--Payments---Vice-President_JR00009956",
+    "source": "workday",
+    "description": "IT Project Manager (Payments), Vice President at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-ocbc--job-OCBC-Singapore-VP--AVP---IT-Project-Manager---Global-Trade-Finance-JR000097",
+    "title": "VP/ AVP,  IT Project Manager – Global Trade Finance",
+    "company": "OCBC",
+    "location": "OCBC Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/VP--AVP---IT-Project-Manager---Global-Trade-Finance_JR00009756",
+    "source": "workday",
+    "description": "VP/ AVP,  IT Project Manager – Global Trade Finance at OCBC. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-sggovterp--job-EDB---SG-SINGAPORE-Technical-Product-Manager--Singapore-Global-Network-JR-1",
+    "title": "Technical Product Manager, Singapore Global Network",
+    "company": "Singapore Public Service",
+    "location": "EDB - SG SINGAPORE",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Product",
+    "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/EDB---SG-SINGAPORE/Technical-Product-Manager--Singapore-Global-Network_JR-10000050898",
+    "source": "workday",
+    "description": "Technical Product Manager, Singapore Global Network at Singapore Public Service. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "mcf-10d83858f37630eafba531146ae9013e",
+    "title": "[SWDA] Data Product Manager -z",
+    "company": "KOPI RECRUIT PTE. LTD.",
+    "location": "PANTECH BUSINESS HUB, PANDAN LOOP, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$5k - S$8k",
+    "posted": "2026-12-20",
+    "tags": [
+      "Data"
+    ],
+    "category": "Product",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/consulting/swda-data-product-manager-z-avepoint-singapore-10d83858f37630eafba531146ae9013e",
+    "source": "mycareersfuture",
+    "description": "[SWDA] Data Product Manager -z at KOPI RECRUIT PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-72a07730a126fcc59dc3e84ab040e131",
+    "title": "IT Manager #82701",
+    "company": "ANRADUS PTE. LTD.",
+    "location": "Islandwide, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$5k - S$6k",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/manager-82701-anradus-72a07730a126fcc59dc3e84ab040e131",
+    "source": "mycareersfuture",
+    "description": "IT Manager #82701 at ANRADUS PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "adzuna-6011406733",
+    "title": "Senior Project Manager",
+    "company": "DXC Technology",
+    "location": "Australia",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.adzuna.com.au/details/6011406733?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "Job Description: DXC Technology (NYSE: DXC) is a leading enterprise technology and innovation partner delivering software, services, and solutions to global enterprises and public sector organisations — helping them harness AI to drive outcomes at a time of exponential change wit"
+  },
+  {
+    "id": "adzuna-6011484332",
+    "title": "Head of IT",
+    "company": "Jacana Energy",
+    "location": "Darwin Region, Northern Territory",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "$240k - $258k",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.adzuna.com.au/details/6011484332?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "The Head of IT leads the ICT Services and the Projects teams. The role will work closely with the executive and senior leadership team and will lead a team of specialist to identify, plan and execute the delivery of strategic initiatives including the ICT transformation roadmap a"
+  },
+  {
+    "id": "gh-gitlab-8478405002",
+    "title": "Engineering Manager, SSCS: Supply Chain",
+    "company": "GitLab",
+    "location": "Bangalore, India; Remote, India; Remote, Israel; Remote, Poland; Remote, United Kingdom",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-19",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8478405002",
+    "source": "greenhouse",
+    "description": "Engineering Manager, SSCS: Supply Chain at GitLab. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-okta-8242449",
+    "title": "Senior software engineer",
+    "company": "Okta",
+    "location": "Bengaluru, India",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-19",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
+    "source": "greenhouse",
+    "description": "Senior software engineer at Okta. Apply directly on the employer career page."
   },
   {
     "id": "wd-ocbc--job-BOS-Singapore-Product-Owner---Channels--Assistant-Vice-President-Vice-Presi",
@@ -1571,90 +1746,6 @@
     "description": "Product Owner - Channels, Client Lifecycle Management (Assistant Vice President/Vice President) at OCBC. Apply on the employer Workday careers page."
   },
   {
-    "id": "wd-ocbc--job-OCBC-Singapore-Senior-Engineer--API---Middleware-Development--Java---WSO2--",
-    "title": "Senior Engineer, API & Middleware Development (Java / WSO2)",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "Java"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Senior-Engineer--API---Middleware-Development--Java---WSO2-_JR00010017",
-    "source": "workday",
-    "description": "Senior Engineer, API & Middleware Development (Java / WSO2) at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Singapore-DevOps-Engineer--AVP--JR00010009",
-    "title": "DevOps Engineer (AVP)",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "Infra"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/DevOps-Engineer--AVP-_JR00010009",
-    "source": "workday",
-    "description": "DevOps Engineer (AVP) at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Singapore-Software-Engineer---AVP-JR00012218",
-    "title": "Software Engineer - AVP",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Software-Engineer---AVP_JR00012218",
-    "source": "workday",
-    "description": "Software Engineer - AVP at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Singapore-IT-Project-Manager--Payments---Vice-President-JR00009956",
-    "title": "IT Project Manager (Payments), Vice President",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/IT-Project-Manager--Payments---Vice-President_JR00009956",
-    "source": "workday",
-    "description": "IT Project Manager (Payments), Vice President at OCBC. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-ocbc--job-OCBC-Singapore-VP--AVP---IT-Project-Manager---Global-Trade-Finance-JR000097",
-    "title": "VP/ AVP,  IT Project Manager – Global Trade Finance",
-    "company": "OCBC",
-    "location": "OCBC Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/VP--AVP---IT-Project-Manager---Global-Trade-Finance_JR00009756",
-    "source": "workday",
-    "description": "VP/ AVP,  IT Project Manager – Global Trade Finance at OCBC. Apply on the employer Workday careers page."
-  },
-  {
     "id": "wd-sggovterp--job-Singapore-XMLNAME--LTA-RCID--SENIOR---EXECUTIVE---ENGINEER--SOFTWARE--JR-10",
     "title": "[LTA-RCID] SENIOR / EXECUTIVE / ENGINEER (SOFTWARE)",
     "company": "Singapore Public Service",
@@ -1671,20 +1762,54 @@
     "description": "[LTA-RCID] SENIOR / EXECUTIVE / ENGINEER (SOFTWARE) at Singapore Public Service. Apply on the employer Workday careers page."
   },
   {
-    "id": "wd-sggovterp--job-EDB---SG-SINGAPORE-Technical-Product-Manager--Singapore-Global-Network-JR-1",
-    "title": "Technical Product Manager, Singapore Global Network",
-    "company": "Singapore Public Service",
-    "location": "EDB - SG SINGAPORE",
+    "id": "mcf-3ffbde4fec6a4b903f5b1df28a301bcd",
+    "title": "Product Manager (Cybersecurity Solutions)",
+    "company": "JJ CONSULTING SERVICES",
+    "location": "Islandwide, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "Competitive",
+    "salary": "S$10k - S$14k",
+    "posted": "2026-12-19",
+    "tags": [
+      "Security"
+    ],
+    "category": "Product",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-jj-consulting-services-3ffbde4fec6a4b903f5b1df28a301bcd",
+    "source": "mycareersfuture",
+    "description": "Product Manager (Cybersecurity Solutions) at JJ CONSULTING SERVICES (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-5eb3aa1004b4c7028db5975119e01df5",
+    "title": "Snr Product Manager – Unsecured Loans (12 Month Contract, Bank) UID:2269",
+    "company": "PERSOL SINGAPORE PTE. LTD.",
+    "location": "Islandwide, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$9k - S$12k",
     "posted": "2026-12-19",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/EDB---SG-SINGAPORE/Technical-Product-Manager--Singapore-Global-Network_JR-10000050898",
-    "source": "workday",
-    "description": "Technical Product Manager, Singapore Global Network at Singapore Public Service. Apply on the employer Workday careers page."
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/banking-finance/snr-product-manager-%E2%80%93-unsecured-loans-uid2269-persol-singapore-5eb3aa1004b4c7028db5975119e01df5",
+    "source": "mycareersfuture",
+    "description": "Snr Product Manager – Unsecured Loans (12 Month Contract, Bank) UID:2269 at PERSOL SINGAPORE PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "adzuna-6011100903",
+    "title": "VP of Technology Architecture - Temasek International Pte Ltd",
+    "company": "Temasek International Pte Ltd",
+    "location": "Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-19",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.adzuna.sg/land/ad/6011100903?se=zrnIrSX88RGdJM4AU0OIpg&utm_medium=api&utm_source=538ab1e3&v=27452D99E486E2D3CEED9CBD7678A9471DD5A8D2",
+    "source": "adzuna",
+    "description": "Temasek is a global investment company headquartered in Singapore, with a net portfolio value of S$518 billion (US$401b, €350b, £304b, RMB2.77t) as at 31 March 2026. Our Purpose So Every Generation Prospers guides us to make a difference for today's and future generations. We see"
   },
   {
     "id": "adzuna-6009964217",
@@ -1703,20 +1828,36 @@
     "description": "Help shape the future of software engineering in Australia's defence industry. Are you an experienced Software Engineer who thrives on solving complex technical challenges, developing innovative solutions and leading high-performing teams? At Navantia Australia , we're looking fo"
   },
   {
-    "id": "adzuna-6010196068",
-    "title": "Technology Risk and Governance Director",
-    "company": "PwC Australia",
+    "id": "adzuna-6010898793",
+    "title": "Product Manager",
+    "company": "Hays",
     "location": "Sydney, Sydney Region",
     "region": "APAC",
     "type": "Permanent",
-    "level": "Director",
+    "level": "Senior",
     "salary": "Competitive",
     "posted": "2026-12-19",
     "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.com.au/details/6010196068?utm_medium=api&utm_source=538ab1e3",
+    "category": "Product",
+    "applyUrl": "https://www.adzuna.com.au/land/ad/6010898793?se=qMGoviX88RGVXoGVGRCf6A&utm_medium=api&utm_source=538ab1e3&v=57A7FB4E55C7C3C0236549986F75BFA4D8376BB5",
     "source": "adzuna",
-    "description": "Line of Service Internal Firm Services Industry/Sector Not Applicable Specialism Data Quality Assurance Management Level Director Job Description & Summary Education (if blank, degree and/or field of study not specified) Degrees/Field of Study required: Degrees/Field of Study pre"
+    "description": "Permanent role with great salary for an experienced Product Manager with strong card issuing experience Your new company Join a global financial technology organisation specialising in payments and financial services solutions. This is an opportunity to work within a growing regi"
+  },
+  {
+    "id": "adzuna-6010898736",
+    "title": "Project Manager",
+    "company": "Hays",
+    "location": "Melbourne, Melbourne Region",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-19",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.adzuna.com.au/land/ad/6010898736?se=wEqYvyX88RGDYYfaVJH30w&utm_medium=api&utm_source=538ab1e3&v=25E4CA734111310561FE3803F853ED40DE65E78A",
+    "source": "adzuna",
+    "description": "Job Opportunity :: IT Project Manager :: Melbourne Role: IT Project Manager, Application Projects Duration: Until January 2028 Location: Melbourne CBD Role Purpose : The client is seeking a Senior Project Manager specialised in IT application projects to lead delivery of outstand"
   },
   {
     "id": "gh-okx-8238432003",
@@ -1749,6 +1890,22 @@
     "applyUrl": "https://job-boards.greenhouse.io/alpaca/jobs/6177332004",
     "source": "greenhouse",
     "description": "Senior Software Engineer - New Markets Japan at Alpaca. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-block-5414628008",
+    "title": "Staff Software Engineer, Financial Platform - Issuing",
+    "company": "Block",
+    "location": "Melbourne, Australia",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "http://block.xyz/careers/jobs/5414628008?gh_jid=5414628008",
+    "source": "greenhouse",
+    "description": "Staff Software Engineer, Financial Platform - Issuing at Block. Apply directly on the employer career page."
   },
   {
     "id": "gh-blockchain-6446475",
@@ -2189,22 +2346,6 @@
     "description": "Senior Software Engineer at RWE SUPPLY & TRADING ASIA-PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-d781ef3eb886ffa399a6f026d159c992",
-    "title": "Senior Software Engineer, Platform AI - Singapore",
-    "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
-    "location": "MAPLETREE BUSINESS CITY, PASIR PANJANG ROAD, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$12k - S$23k",
-    "posted": "2026-12-18",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-platform-ai-singapore-google-asia-pacific-d781ef3eb886ffa399a6f026d159c992",
-    "source": "mycareersfuture",
-    "description": "Senior Software Engineer, Platform AI - Singapore at GOOGLE ASIA PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
     "id": "mcf-6a8f08b2582f9237e8e94993d36e523a",
     "title": "Senior Software Engineer",
     "company": "RRECRUITER INT PTE. LTD.",
@@ -2237,20 +2378,20 @@
     "description": "Senior Software Engineer, UI at EUC MODENA PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-419d4e493cafba4e608e7b22f6f44f14",
-    "title": "Senior Software Engineer, Future of Auto SDLC - Singapore",
+    "id": "mcf-d781ef3eb886ffa399a6f026d159c992",
+    "title": "Senior Software Engineer, Platform AI - Singapore",
     "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
     "location": "MAPLETREE BUSINESS CITY, PASIR PANJANG ROAD, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "S$11k - S$22k",
+    "salary": "S$12k - S$23k",
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-future-auto-sdlc-singapore-google-asia-pacific-419d4e493cafba4e608e7b22f6f44f14",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-platform-ai-singapore-google-asia-pacific-d781ef3eb886ffa399a6f026d159c992",
     "source": "mycareersfuture",
-    "description": "Senior Software Engineer, Future of Auto SDLC - Singapore at GOOGLE ASIA PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Senior Software Engineer, Platform AI - Singapore at GOOGLE ASIA PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-b728c9189da9fe178b8682494b0f11c1",
@@ -2269,20 +2410,54 @@
     "description": "Senior Software Engineering Manager at EPAM SYSTEMS PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-cf795970aa9d259509519339619e82f5",
-    "title": "AI PRODUCT MANAGER",
-    "company": "SHEIN STAR PTE. LTD.",
-    "location": "IOI CENTRAL BOULEVARD TOWERS, CENTRAL BOULEVARD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
+    "id": "mcf-b4319c505e9a0e238f514b1a8010ac2b",
+    "title": "Senior Software Engineering Manager, Security Engineering",
+    "company": "GRABTAXI HOLDINGS PTE. LTD.",
+    "location": "MEDIA CLOSE, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "S$6k - S$65k",
+    "salary": "S$15k - S$23k",
+    "posted": "2026-12-18",
+    "tags": [
+      "Security"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/engineering/senior-software-engineering-manager-security-engineering-grabtaxi-holdings-b4319c505e9a0e238f514b1a8010ac2b",
+    "source": "mycareersfuture",
+    "description": "Senior Software Engineering Manager, Security Engineering at GRABTAXI HOLDINGS PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-419d4e493cafba4e608e7b22f6f44f14",
+    "title": "Senior Software Engineer, Future of Auto SDLC - Singapore",
+    "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
+    "location": "MAPLETREE BUSINESS CITY, PASIR PANJANG ROAD, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$11k - S$22k",
     "posted": "2026-12-18",
     "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-product-manager-shein-star-cf795970aa9d259509519339619e82f5",
+    "category": "Engineering",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-future-auto-sdlc-singapore-google-asia-pacific-419d4e493cafba4e608e7b22f6f44f14",
     "source": "mycareersfuture",
-    "description": "AI PRODUCT MANAGER at SHEIN STAR PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Senior Software Engineer, Future of Auto SDLC - Singapore at GOOGLE ASIA PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-2334bef6b0d316361b989b7c2e11d225",
+    "title": "Senior Software/Firmware Engineer (C++)",
+    "company": "RAPSODO PTE. LTD.",
+    "location": "AYER RAJAH CRESCENT, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$8k - S$12k",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/engineering/senior-softwarefirmware-engineer-rapsodo-2334bef6b0d316361b989b7c2e11d225",
+    "source": "mycareersfuture",
+    "description": "Senior Software/Firmware Engineer (C++) at RAPSODO PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-15baf7e5e2c3e2d8dbd445f8575ac2b8",
@@ -2301,36 +2476,38 @@
     "description": "AI Product Manager at TRADEWEB EUROPE LIMITED SINGAPORE BRANCH (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-3f20d6d60965b4b1987da240a2a8c9f2",
-    "title": "Product Manager - AI and Robotics",
-    "company": "DCONSTRUCT ROBOTICS PTE. LTD.",
-    "location": "PIXEL, CENTRAL EXCHANGE GREEN, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
+    "id": "mcf-cf795970aa9d259509519339619e82f5",
+    "title": "AI PRODUCT MANAGER",
+    "company": "SHEIN STAR PTE. LTD.",
+    "location": "IOI CENTRAL BOULEVARD TOWERS, CENTRAL BOULEVARD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "S$8k - S$11k",
+    "salary": "S$6k - S$65k",
     "posted": "2026-12-18",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/engineering/product-manager-ai-robotics-dconstruct-robotics-3f20d6d60965b4b1987da240a2a8c9f2",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-product-manager-shein-star-cf795970aa9d259509519339619e82f5",
     "source": "mycareersfuture",
-    "description": "Product Manager - AI and Robotics at DCONSTRUCT ROBOTICS PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "AI PRODUCT MANAGER at SHEIN STAR PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-782f3055e65ba2778e362699410bfd04",
-    "title": "Technical Program Manager (Semiconductor Packaging & NPI)",
-    "company": "PEOPLE PROFILERS PTE. LTD.",
-    "location": "PLUS, CECIL STREET, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
+    "id": "mcf-3292813cc6a9b8a1fe4fa8a45571908f",
+    "title": "Senior Product Manager (Cybersecurity Solutions)",
+    "company": "JJ CONSULTING SERVICES",
+    "location": "Islandwide, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "S$7k - S$12k",
+    "salary": "S$10k - S$14k",
     "posted": "2026-12-18",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/engineering/technical-program-manager-people-profilers-782f3055e65ba2778e362699410bfd04",
+    "tags": [
+      "Security"
+    ],
+    "category": "Product",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-product-manager-jj-consulting-services-3292813cc6a9b8a1fe4fa8a45571908f",
     "source": "mycareersfuture",
-    "description": "Technical Program Manager (Semiconductor Packaging & NPI) at PEOPLE PROFILERS PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Senior Product Manager (Cybersecurity Solutions) at JJ CONSULTING SERVICES (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-f81728f196d09329c8c1080dc4109897",
@@ -2365,20 +2542,20 @@
     "description": "Senior Technical Program Manager, Region Design at MICROSOFT OPERATIONS PTE LTD (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-db74a61b82ec3bd733843ccaa16b9640",
-    "title": "*GOV* IT Project Manager",
-    "company": "SCIENTEC CONSULTING PTE. LTD.",
-    "location": "Islandwide, Singapore",
+    "id": "mcf-782f3055e65ba2778e362699410bfd04",
+    "title": "Technical Program Manager (Semiconductor Packaging & NPI)",
+    "company": "PEOPLE PROFILERS PTE. LTD.",
+    "location": "PLUS, CECIL STREET, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
     "region": "APAC",
-    "type": "Contract",
+    "type": "Permanent",
     "level": "Senior",
-    "salary": "S$7k - S$10k",
+    "salary": "S$7k - S$12k",
     "posted": "2026-12-18",
     "tags": [],
     "category": "Program",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/gov-project-manager-scientec-consulting-db74a61b82ec3bd733843ccaa16b9640",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/engineering/technical-program-manager-people-profilers-782f3055e65ba2778e362699410bfd04",
     "source": "mycareersfuture",
-    "description": "*GOV* IT Project Manager at SCIENTEC CONSULTING PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Technical Program Manager (Semiconductor Packaging & NPI) at PEOPLE PROFILERS PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-724411a4d5c99834b04e5c1b743a0e07",
@@ -2395,6 +2572,40 @@
     "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/technical-project-manager-cadenza-solutions-724411a4d5c99834b04e5c1b743a0e07",
     "source": "mycareersfuture",
     "description": "Technical Project Manager at CADENZA SOLUTIONS PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-db74a61b82ec3bd733843ccaa16b9640",
+    "title": "*GOV* IT Project Manager",
+    "company": "SCIENTEC CONSULTING PTE. LTD.",
+    "location": "Islandwide, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$7k - S$10k",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/gov-project-manager-scientec-consulting-db74a61b82ec3bd733843ccaa16b9640",
+    "source": "mycareersfuture",
+    "description": "*GOV* IT Project Manager at SCIENTEC CONSULTING PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-6ec3ef181b29c47d7aae4d157f1c8da1",
+    "title": "Project Manager- IT Infrastructure -Cloud AWS and GCP",
+    "company": "PATH INFOTECH PTE. LTD.",
+    "location": "ROBINSON ROAD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$8k - S$9k",
+    "posted": "2026-12-18",
+    "tags": [
+      "Infra"
+    ],
+    "category": "Program",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-infrastructure-cloud-aws-gcp-path-infotech-6ec3ef181b29c47d7aae4d157f1c8da1",
+    "source": "mycareersfuture",
+    "description": "Project Manager- IT Infrastructure -Cloud AWS and GCP at PATH INFOTECH PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "adzuna-6009269667",
@@ -2464,22 +2675,6 @@
     "description": "GovTech is the lead agency driving Singapore’s Smart Nation initiatives and public sector digital transformation. As the Centre of Excellence for Infocomm Technology and Smart Systems (ICT & SS), GovTech develops the Singapore Government’s capabilities in Data Science & Artificia"
   },
   {
-    "id": "adzuna-6009242502",
-    "title": "Senior IT Strategy & Investment Analyst",
-    "company": "Coupang, Inc.",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$1k - $2k",
-    "posted": "2026-12-18",
-    "tags": [],
-    "category": "IT",
-    "applyUrl": "https://www.adzuna.sg/details/6009242502?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Coupang is hiring a senior analyst for Corporate IT’s roadmapping function, turning service health, asset lifecycle, incident trends, employee experience, vendor timing, and budget signals into prioritized investment decisions. You will assess value, cost, risk, and timing; align"
-  },
-  {
     "id": "adzuna-6009247687",
     "title": "Senior IT Strategy & Investment Analyst",
     "company": "Coupang",
@@ -2494,6 +2689,22 @@
     "applyUrl": "https://www.adzuna.sg/details/6009247687?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "Coupang is seeking a senior analyst to support Corporate IT roadmapping by turning service health, asset lifecycle, incident trends, employee experience, vendor timing, and budget signals into prioritized investment decisions. You will build business cases and financial models, a"
+  },
+  {
+    "id": "adzuna-6009242502",
+    "title": "Senior IT Strategy & Investment Analyst",
+    "company": "Coupang, Inc.",
+    "location": "Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "$1k - $2k",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.adzuna.sg/details/6009242502?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "Coupang is hiring a senior analyst for Corporate IT’s roadmapping function, turning service health, asset lifecycle, incident trends, employee experience, vendor timing, and budget signals into prioritized investment decisions. You will assess value, cost, risk, and timing; align"
   },
   {
     "id": "adzuna-6008642113",
@@ -2576,6 +2787,24 @@
     "description": "Senior IT Project Manager | Applications Location: Docklands, Melbourne | Hybrid Contract: 12 Months Rate: $800 per day Superannuation About the Role Chandler Macleod is seeking an experienced Senior IT Project Manager to join a Victorian Government organisation on a 12-month con"
   },
   {
+    "id": "adzuna-6009295830",
+    "title": "IT Project Manager - Infrastructure and Cyber",
+    "company": "Enterprise IT Resources",
+    "location": "Parramatta, Parramatta Area",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "$1k - $1k",
+    "posted": "2026-12-18",
+    "tags": [
+      "Infra"
+    ],
+    "category": "Program",
+    "applyUrl": "https://www.adzuna.com.au/details/6009295830?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "IT Project Manager | Cyber Security & Infrastructure Location: Sydney | Hybrid working Employment type: Contract About the opportunity We are seeking an experienced IT Project Managers to lead the delivery of multiple cyber security, infrastructure and technology risk remediation"
+  },
+  {
     "id": "adzuna-6008590435",
     "title": "IT Project Manager | Healthcare Applications",
     "company": "Genesis",
@@ -2656,10 +2885,10 @@
     "description": "Principal AI Engineer, Chatbot Development at OKX. Apply directly on the employer career page."
   },
   {
-    "id": "gh-okx-7671615003",
+    "id": "gh-okx-7671614003",
     "title": "Senior/Principal Product Manager, DEX Trading",
     "company": "OKX",
-    "location": "Hong Kong, Hong Kong SAR",
+    "location": "Singapore, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
@@ -2667,7 +2896,7 @@
     "posted": "2026-12-17",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/7671615003",
+    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/7671614003",
     "source": "greenhouse",
     "description": "Senior/Principal Product Manager, DEX Trading at OKX. Apply directly on the employer career page."
   },
@@ -2784,24 +3013,6 @@
     "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5073354101",
     "source": "greenhouse",
     "description": "Head of Product Governance & Localization at Bybit. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-bybit-4942186101",
-    "title": "Lead Backend Development Engineer",
-    "company": "Bybit",
-    "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-17",
-    "tags": [
-      "Backend"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4942186101",
-    "source": "greenhouse",
-    "description": "Lead Backend Development Engineer at Bybit. Apply directly on the employer career page."
   },
   {
     "id": "gh-bybit-4947347101",
@@ -3010,10 +3221,10 @@
     "description": "Principal Database Development Engineer at Bybit. Apply directly on the employer career page."
   },
   {
-    "id": "gh-bybit-5015356101",
+    "id": "gh-bybit-5008561101",
     "title": "Principal DevOps Engineer",
     "company": "Bybit",
-    "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+    "location": "Kuala Lumpur, Malaysia",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
@@ -3023,7 +3234,7 @@
       "Infra"
     ],
     "category": "Engineering",
-    "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015356101",
+    "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5008561101",
     "source": "greenhouse",
     "description": "Principal DevOps Engineer at Bybit. Apply directly on the employer career page."
   },
@@ -3144,6 +3355,22 @@
     "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4958691101",
     "source": "greenhouse",
     "description": "Principal Risk Control Architect at Bybit. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-bybit-5019024101",
+    "title": "Principal Risk Control Development Engineer",
+    "company": "Bybit",
+    "location": "Kuala Lumpur, Malaysia",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-17",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019024101",
+    "source": "greenhouse",
+    "description": "Principal Risk Control Development Engineer at Bybit. Apply directly on the employer career page."
   },
   {
     "id": "gh-datadog-8440033",
@@ -3374,40 +3601,6 @@
     "description": "Senior Software Engineer at DOODLE LABS (SG) PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-b7b41a275d6d6cf2837ecf03367d61ef",
-    "title": "Senior Software Engineer, Watch Software - Singapore",
-    "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
-    "location": "MAPLETREE BUSINESS CITY, PASIR PANJANG ROAD, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$12k - S$23k",
-    "posted": "2026-12-17",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-watch-software-singapore-google-asia-pacific-b7b41a275d6d6cf2837ecf03367d61ef",
-    "source": "mycareersfuture",
-    "description": "Senior Software Engineer, Watch Software - Singapore at GOOGLE ASIA PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-bf481cd80789c80920515a70aaeddaf3",
-    "title": "Senior Software Engineer (Backend)",
-    "company": "MINDEN INTERNATIONAL PTE. LTD.",
-    "location": "BEACH CENTRE, BEACH ROAD, D07 Middle Road, Golden Mile, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$9k - S$11k",
-    "posted": "2026-12-17",
-    "tags": [
-      "Backend"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/engineering/senior-software-engineer-minden-international-bf481cd80789c80920515a70aaeddaf3",
-    "source": "mycareersfuture",
-    "description": "Senior Software Engineer (Backend) at MINDEN INTERNATIONAL PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
     "id": "mcf-f060495bc9d6419cdf8dd79155ba9a2d",
     "title": "Senior Software Engineering Manager, Multilingual AI",
     "company": "APPLE SOUTH ASIA PTE. LTD.",
@@ -3438,6 +3631,40 @@
     "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-developer-ntt-singapore-0a09e4135f69fa4db798265240760657",
     "source": "mycareersfuture",
     "description": "Senior Software Developer at NTT SINGAPORE PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-bf481cd80789c80920515a70aaeddaf3",
+    "title": "Senior Software Engineer (Backend)",
+    "company": "MINDEN INTERNATIONAL PTE. LTD.",
+    "location": "BEACH CENTRE, BEACH ROAD, D07 Middle Road, Golden Mile, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$9k - S$11k",
+    "posted": "2026-12-17",
+    "tags": [
+      "Backend"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/engineering/senior-software-engineer-minden-international-bf481cd80789c80920515a70aaeddaf3",
+    "source": "mycareersfuture",
+    "description": "Senior Software Engineer (Backend) at MINDEN INTERNATIONAL PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-b7b41a275d6d6cf2837ecf03367d61ef",
+    "title": "Senior Software Engineer, Watch Software - Singapore",
+    "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
+    "location": "MAPLETREE BUSINESS CITY, PASIR PANJANG ROAD, D05 Pasir Panjang, Hong Leong Garden, Clementi New Town, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$12k - S$23k",
+    "posted": "2026-12-17",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-watch-software-singapore-google-asia-pacific-b7b41a275d6d6cf2837ecf03367d61ef",
+    "source": "mycareersfuture",
+    "description": "Senior Software Engineer, Watch Software - Singapore at GOOGLE ASIA PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-1c002db117115f969922d9f0e93e0754",
@@ -3600,22 +3827,6 @@
     "description": "Technical Project Manager – IT Manufacturing at ARYAN SOLUTIONS PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-37227b49d2db4e73983652ffb8a164bb",
-    "title": "Project Manager-ICT *1 Year Contract (Renewable)*",
-    "company": "AMBITION GROUP SINGAPORE PTE. LTD.",
-    "location": "Islandwide, Singapore",
-    "region": "APAC",
-    "type": "Contract",
-    "level": "Senior",
-    "salary": "S$6k - S$9k",
-    "posted": "2026-12-17",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-ict-1-year-contract-ambition-group-singapore-37227b49d2db4e73983652ffb8a164bb",
-    "source": "mycareersfuture",
-    "description": "Project Manager-ICT *1 Year Contract (Renewable)* at AMBITION GROUP SINGAPORE PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
     "id": "mcf-6fabec0c30fd28b49403e6f2d8c7732e",
     "title": "Head of IT",
     "company": "FNDR HEADHUNTING PTE. LTD.",
@@ -3759,7 +3970,7 @@
     "posted": "2026-12-17",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://www.adzuna.sg/land/ad/6008184137?se=KAUQZl778RGbgvKzirB6aA&utm_medium=api&utm_source=538ab1e3&v=C387E3654AF2372A7E3B31269C36A511A40476B9",
+    "applyUrl": "https://www.adzuna.sg/land/ad/6008184137?se=9AkbpCX88RGDYYfaVJH30w&utm_medium=api&utm_source=538ab1e3&v=C387E3654AF2372A7E3B31269C36A511A40476B9",
     "source": "adzuna",
     "description": "We are partnered with a digital bank that is expanding its Product team. This is a commercially focused product role responsible for assessing product-market fit, developing pricing and business cases, launching new propositions, and scaling products based on measurable financial"
   },
@@ -3878,26 +4089,10 @@
     "description": "ABOUT THE BRANCH & SECTION The Government Services Branch (GSB) delivers secure, innovative and whole-of-government services to Commonwealth agencies that support collaboration and information management across the Australian Government. The branch is responsible for delivering a"
   },
   {
-    "id": "adzuna-6007166966",
-    "title": "Product Manager",
-    "company": "Commonwealth Bank of Australia",
-    "location": "New South Wales, Australia",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-17",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.adzuna.com.au/details/6007166966?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Product Manager, Digitally Purchase – Digital Growth Engine You’re an accomplished Product Manager, driven to deliver exceptional outcomes. We’re committed to delivering outstanding digital customer experiences. Together, we can simplify home lending and empower more Australians "
-  },
-  {
-    "id": "gh-okx-7712844003",
+    "id": "gh-okx-7712845003",
     "title": "Product Manager / Director, Trading Products",
     "company": "OKX",
-    "location": "Singapore, Singapore",
+    "location": "Hong Kong, Hong Kong SAR",
     "region": "APAC",
     "type": "Permanent",
     "level": "Director",
@@ -3905,7 +4100,7 @@
     "posted": "2026-12-16",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/7712844003",
+    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/7712845003",
     "source": "greenhouse",
     "description": "Product Manager / Director, Trading Products at OKX. Apply directly on the employer career page."
   },
@@ -3994,22 +4189,6 @@
     "description": "Senior Solutions Architect, Modernization Specialist at MongoDB. Apply directly on the employer career page."
   },
   {
-    "id": "gh-okta-8242443",
-    "title": "Senior Software Engineer - Advanced Threat Protection",
-    "company": "Okta",
-    "location": "Bengaluru",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-16",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242443",
-    "source": "greenhouse",
-    "description": "Senior Software Engineer - Advanced Threat Protection at Okta. Apply directly on the employer career page."
-  },
-  {
     "id": "gh-okta-8236508",
     "title": "Staff Software Engineer - Full Stack",
     "company": "Okta",
@@ -4043,22 +4222,6 @@
     "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022950",
     "source": "greenhouse",
     "description": "Staff Software Engineer - Infra & Database at Okta. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-okta-8487643",
-    "title": "Staff Software Engineer - Windows",
-    "company": "Okta",
-    "location": "Bengaluru",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-16",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487643",
-    "source": "greenhouse",
-    "description": "Staff Software Engineer - Windows at Okta. Apply directly on the employer career page."
   },
   {
     "id": "ashby-snowflake-ed2af114-3dd7-4f9d-8c26-24dd4b26a754",
@@ -4159,22 +4322,6 @@
     "description": "Senior Manager (AI Engineer) (Future Capabilities) at Singapore Public Service. Apply on the employer Workday careers page."
   },
   {
-    "id": "mcf-061c88c0a216dcd342f087c087639ccd",
-    "title": "Senior Software Engineer – ByteCloud",
-    "company": "BYTEDANCE PTE. LTD.",
-    "location": "RAFFLES QUAY, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$11k - S$22k",
-    "posted": "2026-12-16",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-%E2%80%93-bytecloud-bytedance-061c88c0a216dcd342f087c087639ccd",
-    "source": "mycareersfuture",
-    "description": "Senior Software Engineer – ByteCloud at BYTEDANCE PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
     "id": "mcf-2c16cbba3b7eddef98d6fb78bb73f0d5",
     "title": "Senior Software Engineer",
     "company": "HCL SINGAPORE PTE. LTD.",
@@ -4191,36 +4338,20 @@
     "description": "Senior Software Engineer at HCL SINGAPORE PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-7aef4f7986ce1822c32a52aa18ec1948",
-    "title": "Senior Software Engineer, Linux Kernel",
+    "id": "mcf-061c88c0a216dcd342f087c087639ccd",
+    "title": "Senior Software Engineer – ByteCloud",
     "company": "BYTEDANCE PTE. LTD.",
     "location": "RAFFLES QUAY, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
-    "salary": "S$11k - S$23k",
+    "salary": "S$11k - S$22k",
     "posted": "2026-12-16",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-linux-kernel-bytedance-7aef4f7986ce1822c32a52aa18ec1948",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-%E2%80%93-bytecloud-bytedance-061c88c0a216dcd342f087c087639ccd",
     "source": "mycareersfuture",
-    "description": "Senior Software Engineer, Linux Kernel at BYTEDANCE PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-3a364fc8afb647d22855364d28047dc8",
-    "title": "Senior Software Development Engineer - NoSQL (Graph)",
-    "company": "BYTEDANCE PTE. LTD.",
-    "location": "RAFFLES QUAY, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$10k - S$20k",
-    "posted": "2026-12-16",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-development-engineer-nosql-bytedance-3a364fc8afb647d22855364d28047dc8",
-    "source": "mycareersfuture",
-    "description": "Senior Software Development Engineer - NoSQL (Graph) at BYTEDANCE PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Senior Software Engineer – ByteCloud at BYTEDANCE PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-7bba1d9fc2549354e85de940190626ba",
@@ -4237,38 +4368,6 @@
     "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-upper-spring-consulting-7bba1d9fc2549354e85de940190626ba",
     "source": "mycareersfuture",
     "description": "Product Manager at UPPER SPRING CONSULTING PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-4392682b9cb5c9e4732d2386664937b8",
-    "title": "AI Product Manager",
-    "company": "AVENSYS SERVICES PTE. LTD.",
-    "location": "NORTHSTAR @ AMK, ANG MO KIO AVENUE 5, D20 Ang Mo Kio, Bishan, Singapore",
-    "region": "APAC",
-    "type": "Contract",
-    "level": "Senior",
-    "salary": "S$6k - S$12k",
-    "posted": "2026-12-16",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-product-manager-avensys-services-4392682b9cb5c9e4732d2386664937b8",
-    "source": "mycareersfuture",
-    "description": "AI Product Manager at AVENSYS SERVICES PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-d4bb8bf9f99589e658e835c4168d9d2c",
-    "title": "AI Product Manager",
-    "company": "AVN DIGITAL PTE. LTD.",
-    "location": "NORTHSTAR @ AMK, ANG MO KIO AVENUE 5, D20 Ang Mo Kio, Bishan, Singapore",
-    "region": "APAC",
-    "type": "Contract",
-    "level": "Senior",
-    "salary": "S$6k - S$12k",
-    "posted": "2026-12-16",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-product-manager-avn-digital-d4bb8bf9f99589e658e835c4168d9d2c",
-    "source": "mycareersfuture",
-    "description": "AI Product Manager at AVN DIGITAL PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-f4972be0ba142a1104375d51b4f1975a",
@@ -4319,22 +4418,6 @@
     "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-applications-pccw-solutions-insys-2e53d55cf2eb9710f761fcce9df1b707",
     "source": "mycareersfuture",
     "description": "IT Project Manager - Applications (COTS) at PCCW SOLUTIONS INSYS PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-4f2aaecb99d0e9bed27032410eb24d73",
-    "title": "Project Manager-Application Services",
-    "company": "EXCELTECH COMPUTERS PTE. LTD.",
-    "location": "THE SIGNATURE, CHANGI BUSINESS PARK CENTRAL 2, D16 Bedok, Eastwood, Kew Drive, Upper East Coast, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$7k - S$10k",
-    "posted": "2026-12-16",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-application-services-exceltech-computers-4f2aaecb99d0e9bed27032410eb24d73",
-    "source": "mycareersfuture",
-    "description": "Project Manager-Application Services at EXCELTECH COMPUTERS PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-e82820324cfb42cc847d794ac2ae25de",
@@ -4435,6 +4518,22 @@
     "applyUrl": "https://www.adzuna.sg/details/6006161332?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "Alvarez & Marsal is seeking an IT Business Partner to connect business units with Corporate IT and maximize the value of technology services. You will manage regional IT demand, work with business leaders on effective technology solutions, contribute to projects and change manage"
+  },
+  {
+    "id": "adzuna-6005442965",
+    "title": "IT Strategy (Financial Services) Manager, Technology Consulting",
+    "company": "EY",
+    "location": "Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "$1k - $2k",
+    "posted": "2026-12-16",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.adzuna.sg/details/6005442965?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "As a Technology Consulting professional, you'll help businesses realise the value they can gain from their IT investments — supporting strategy and being a key growth driver. As part of a high-performing team, you'll deliver exceptional client service — providing advice on how te"
   },
   {
     "id": "adzuna-6005784623",
@@ -5299,6 +5398,22 @@
     "description": "Senior Scale Solution Engineer (Korean-speaking; English required) at Databricks. Apply directly on the employer career page."
   },
   {
+    "id": "gh-databricks-8652984002",
+    "title": "Senior Solutions Architect",
+    "company": "Databricks",
+    "location": "Bengaluru, India",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-15",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8652984002",
+    "source": "greenhouse",
+    "description": "Senior Solutions Architect at Databricks. Apply directly on the employer career page."
+  },
+  {
     "id": "gh-databricks-8568023002",
     "title": "Senior Solutions Architect (Lakebase)",
     "company": "Databricks",
@@ -5363,22 +5478,6 @@
     "description": "Sr. Manager, Field Engineering - Enterprise at Databricks. Apply directly on the employer career page."
   },
   {
-    "id": "gh-databricks-8555674002",
-    "title": "Sr. Staff Forward Deployed Engineer",
-    "company": "Databricks",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-15",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8555674002",
-    "source": "greenhouse",
-    "description": "Sr. Staff Forward Deployed Engineer at Databricks. Apply directly on the employer career page."
-  },
-  {
     "id": "gh-databricks-8922954002",
     "title": "Sr. Technical Program Manager, FDE",
     "company": "Databricks",
@@ -5409,22 +5508,6 @@
     "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8428818002",
     "source": "greenhouse",
     "description": "Staff Developer Advocate at Databricks. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-databricks-8530855002",
-    "title": "Staff Forward Deployed Engineer",
-    "company": "Databricks",
-    "location": "Remote - India",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-15",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
-    "source": "greenhouse",
-    "description": "Staff Forward Deployed Engineer at Databricks. Apply directly on the employer career page."
   },
   {
     "id": "gh-databricks-8788176002",
@@ -5561,22 +5644,6 @@
     "description": "Senior Software Engineer at RAKUTEN ASIA PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-cd3c1ef48df20148b8370734c71a1124",
-    "title": "Senior Fullstack Software Engineer",
-    "company": "RAKUTEN ASIA PTE. LTD.",
-    "location": "CAPITAGREEN, MARKET STREET, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$11k - S$20k",
-    "posted": "2026-12-15",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-fullstack-software-engineer-rakuten-asia-cd3c1ef48df20148b8370734c71a1124",
-    "source": "mycareersfuture",
-    "description": "Senior Fullstack Software Engineer at RAKUTEN ASIA PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
     "id": "mcf-fe1ac84da3ad7593e9d291a572289dbd",
     "title": "Senior Software Engineer",
     "company": "ATT DIGIVERSE PTE. LTD.",
@@ -5609,25 +5676,6 @@
     "description": "Global Product Manager at SIVANTOS PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-bed3207f9d3a1136d8df616e1e06e987",
-    "title": "Assistant Manager, IT Infrastructure & Cybersecurity",
-    "company": "CLA SE ASIA HOLDINGS PTE. LTD.",
-    "location": "ROBINSON ROAD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$4k - S$5k",
-    "posted": "2026-12-15",
-    "tags": [
-      "Infra",
-      "Security"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/assistant-manager-infrastructure-cybersecurity-cla-se-asia-holdings-bed3207f9d3a1136d8df616e1e06e987",
-    "source": "mycareersfuture",
-    "description": "Assistant Manager, IT Infrastructure & Cybersecurity at CLA SE ASIA HOLDINGS PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
     "id": "mcf-3819d3afd7a0bf73b07252f58f6e07b3",
     "title": "Technical Program Manager",
     "company": "CUSP AI PTE. LTD.",
@@ -5658,40 +5706,6 @@
     "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-nsearch-global-1c1bbca228bbb8e5d8271225a9a7c854",
     "source": "mycareersfuture",
     "description": "Project Manager (IT Applications) at NSEARCH GLOBAL PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-b20b8792b609f4ec2f9dc5f6d0a5dad9",
-    "title": "Senior IT Project Manager (6 month contract)",
-    "company": "OLIVER JAMES ASSOCIATES (SINGAPORE) PTE. LTD.",
-    "location": "SINGAPORE LAND TOWER, RAFFLES PLACE, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
-    "region": "APAC",
-    "type": "Contract",
-    "level": "Senior",
-    "salary": "S$8k - S$12k",
-    "posted": "2026-12-15",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-project-manager-oliver-james-associates-b20b8792b609f4ec2f9dc5f6d0a5dad9",
-    "source": "mycareersfuture",
-    "description": "Senior IT Project Manager (6 month contract) at OLIVER JAMES ASSOCIATES (SINGAPORE) PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-aafb1f24f1c156c134fb03af5cc170f6",
-    "title": "Assistant Project Manager(IT Infrastructure)",
-    "company": "OAKTREE CONSULTING",
-    "location": "PENINSULA PLAZA, NORTH BRIDGE ROAD, D06 Beach Road, High Street, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$6k - S$7k",
-    "posted": "2026-12-15",
-    "tags": [
-      "Infra"
-    ],
-    "category": "Program",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/banking-finance/assistant-project-manager-oaktree-consulting-aafb1f24f1c156c134fb03af5cc170f6",
-    "source": "mycareersfuture",
-    "description": "Assistant Project Manager(IT Infrastructure) at OAKTREE CONSULTING (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-dbb1e2026fa8c10f1ed03edebfd884c6",
@@ -5741,7 +5755,7 @@
     "posted": "2026-12-15",
     "tags": [],
     "category": "IT",
-    "applyUrl": "https://www.adzuna.sg/land/ad/6004621779?se=xhHYZl778RGfLuwQO5t2CQ&utm_medium=api&utm_source=538ab1e3&v=43FF33E608CBCD01EC402395F2ACB40F9D80412B",
+    "applyUrl": "https://www.adzuna.sg/land/ad/6004621779?se=YMy8qyX88RGyXvd8pZbabg&utm_medium=api&utm_source=538ab1e3&v=43FF33E608CBCD01EC402395F2ACB40F9D80412B",
     "source": "adzuna",
     "description": "The successful candidate will provide leadership across IT operations, incident management and service delivery, working closely with regional and global stakeholders to drive operational efficiency and continuous improvement. Key Responsibilities Lead and oversee regional IT ope"
   },
@@ -5830,10 +5844,10 @@
     "description": "Senior Product Manager, DevOps and AI Agent at OKX. Apply directly on the employer career page."
   },
   {
-    "id": "gh-okx-8233831003",
+    "id": "gh-okx-8233835003",
     "title": "(Senior) Product Manager, DEX Institution Trading",
     "company": "OKX",
-    "location": "Hong Kong, Hong Kong SAR",
+    "location": "Singapore, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
@@ -5841,15 +5855,15 @@
     "posted": "2026-12-14",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8233831003",
+    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8233835003",
     "source": "greenhouse",
     "description": "(Senior) Product Manager, DEX Institution Trading at OKX. Apply directly on the employer career page."
   },
   {
-    "id": "gh-okx-8200181003",
+    "id": "gh-okx-8233840003",
     "title": "(Senior) Product Manager, Web3 Security and Risk Control",
     "company": "OKX",
-    "location": "Hong Kong, Hong Kong SAR",
+    "location": "Singapore, Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
@@ -5859,7 +5873,7 @@
       "Security"
     ],
     "category": "Product",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8200181003",
+    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8233840003",
     "source": "greenhouse",
     "description": "(Senior) Product Manager, Web3 Security and Risk Control at OKX. Apply directly on the employer career page."
   },
@@ -5986,22 +6000,6 @@
     "description": "Senior Manager, Customer Engineer, Japan at Cloudflare. Apply directly on the employer career page."
   },
   {
-    "id": "gh-mongodb-8484559",
-    "title": "Senior Solutions Architect",
-    "company": "MongoDB",
-    "location": "Bengaluru",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-14",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8484559",
-    "source": "greenhouse",
-    "description": "Senior Solutions Architect at MongoDB. Apply directly on the employer career page."
-  },
-  {
     "id": "gh-okta-8317731",
     "title": "Senior Software Engineer - Full Stack",
     "company": "Okta",
@@ -6118,36 +6116,20 @@
     "description": "[LTA-T&ID] PRINCIPAL / SENIOR / EXECUTIVE SOFTWARE ENGINEER, SYSTEMS at Singapore Public Service. Apply on the employer Workday careers page."
   },
   {
-    "id": "mcf-f9c2f46f18a87e29afc8fba85c34e232",
-    "title": "Senior Software Engineer (Payment Defects & Incidents)",
-    "company": "WISE ASIA-PACIFIC PTE. LTD.",
-    "location": "PLQ3, TANJONG KATONG ROAD, D15 Joo Chiat, Katong, Amber Road, Singapore",
+    "id": "mcf-54311dfe17dbf9e133d0248be7d2180e",
+    "title": "Senior Software Developer",
+    "company": "ALLEGIS GROUP SINGAPORE PRIVATE LIMITED",
+    "location": "Islandwide, Singapore",
     "region": "APAC",
-    "type": "Permanent",
+    "type": "Contract",
     "level": "Senior",
-    "salary": "S$12k - S$15k",
+    "salary": "S$10k - S$20k",
     "posted": "2026-12-14",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/banking-finance/senior-software-engineer-wise-asia-pacific-f9c2f46f18a87e29afc8fba85c34e232",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-developer-allegis-group-singapore-54311dfe17dbf9e133d0248be7d2180e",
     "source": "mycareersfuture",
-    "description": "Senior Software Engineer (Payment Defects & Incidents) at WISE ASIA-PACIFIC PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-48010d3040b33a57e71c70b1ed50feca",
-    "title": "Staff Product Manager",
-    "company": "AIRWALLEX (SINGAPORE) PTE. LTD.",
-    "location": "CITY HOUSE, ROBINSON ROAD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$17k - S$25k",
-    "posted": "2026-12-14",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/staff-product-manager-airwallex-48010d3040b33a57e71c70b1ed50feca",
-    "source": "mycareersfuture",
-    "description": "Staff Product Manager at AIRWALLEX (SINGAPORE) PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Senior Software Developer at ALLEGIS GROUP SINGAPORE PRIVATE LIMITED (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-297bd2ec04f94ba1a18b573e2b95f817",
@@ -6166,20 +6148,36 @@
     "description": "Product Manager at DOCTOR WORLD PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-fbd7f4f43539b27dec1d144637facbd0",
-    "title": "Product Manager",
-    "company": "ELLIOTT MOSS CONSULTING PTE. LTD.",
-    "location": "HIGH STREET PLAZA, HIGH STREET, D06 Beach Road, High Street, Singapore",
+    "id": "mcf-48010d3040b33a57e71c70b1ed50feca",
+    "title": "Staff Product Manager",
+    "company": "AIRWALLEX (SINGAPORE) PTE. LTD.",
+    "location": "CITY HOUSE, ROBINSON ROAD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
     "region": "APAC",
-    "type": "Contract",
+    "type": "Permanent",
     "level": "Senior",
-    "salary": "S$14k - S$16k",
+    "salary": "S$17k - S$25k",
     "posted": "2026-12-14",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-elliott-moss-consulting-fbd7f4f43539b27dec1d144637facbd0",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/staff-product-manager-airwallex-48010d3040b33a57e71c70b1ed50feca",
     "source": "mycareersfuture",
-    "description": "Product Manager at ELLIOTT MOSS CONSULTING PTE. LTD. (MyCareersFuture Singapore)."
+    "description": "Staff Product Manager at AIRWALLEX (SINGAPORE) PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
+    "id": "mcf-cee8742c9a8e05eb836d1d3eba8bd1cf",
+    "title": "Product Manager",
+    "company": "AIRWALLEX (SINGAPORE) PTE. LTD.",
+    "location": "CITY HOUSE, ROBINSON ROAD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$9k - S$17k",
+    "posted": "2026-12-14",
+    "tags": [],
+    "category": "Product",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-airwallex-cee8742c9a8e05eb836d1d3eba8bd1cf",
+    "source": "mycareersfuture",
+    "description": "Product Manager at AIRWALLEX (SINGAPORE) PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-75785201ce8563b6e2fc700e0a4fa636",
@@ -6248,6 +6246,24 @@
     "description": "Technical Project Manager – IT Manufacturing at INFRASOFT TECHNOLOGIES PTE LTD (MyCareersFuture Singapore)."
   },
   {
+    "id": "mcf-c6472e92cdba7053d629b75dc436816a",
+    "title": "Technical Project Manager – IT Infrastructure",
+    "company": "INFRASOFT TECHNOLOGIES PTE LTD",
+    "location": "INTERNATIONAL PLAZA, ANSON ROAD, D02 Anson, Tanjong Pagar, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$10k - S$14k",
+    "posted": "2026-12-14",
+    "tags": [
+      "Infra"
+    ],
+    "category": "Program",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/technical-project-manager-%E2%80%93-infrastructure-infrasoft-technologies-c6472e92cdba7053d629b75dc436816a",
+    "source": "mycareersfuture",
+    "description": "Technical Project Manager – IT Infrastructure at INFRASOFT TECHNOLOGIES PTE LTD (MyCareersFuture Singapore)."
+  },
+  {
     "id": "mcf-f7a6cadc0ed61a008f033d013526f76e",
     "title": "[0580] Digital Transformation Lead - IT Strategy [AI / Data Strategy / IT Governance] - Woodlands / 5 days / $6.6k",
     "company": "THE SUPREME HR ADVISORY PTE. LTD.",
@@ -6309,7 +6325,7 @@
     "posted": "2026-12-14",
     "tags": [],
     "category": "Program",
-    "applyUrl": "https://www.adzuna.sg/land/ad/6003833569?se=OPB4Zl778RGW6rFLPVdMbA&utm_medium=api&utm_source=538ab1e3&v=FBF4CD0E587859C713CB83D202284C5C104DFD8A",
+    "applyUrl": "https://www.adzuna.sg/land/ad/6003833569?se=9qcXqCX88RGzoc3Ci-or1Q&utm_medium=api&utm_source=538ab1e3&v=FBF4CD0E587859C713CB83D202284C5C104DFD8A",
     "source": "adzuna",
     "description": "WHO WE ARE: As Singapore's longest established bank, we have been dedicated to enabling individuals and businesses to achieve their aspirations since 1932. How? By taking the time to truly understand people. From there, we provide support, services, solutions, and career paths th"
   },
@@ -6476,22 +6492,6 @@
     "description": "Lead end-to-end digital product development and delivery. Work closely with business stakeholders and development teams to gather and translate business needs into product requirements. Define product roadmap, strategy and priorities based on business objectives. Manage and prior"
   },
   {
-    "id": "adzuna-6002249778",
-    "title": "Product Manager",
-    "company": "idc technologies  pte. ltd.",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$1k - $2k",
-    "posted": "2026-12-13",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.adzuna.sg/details/6002249778?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Key Responsibilities User discovery and requirements: Lead discovery with the asset class teams and other users through interviews and workshops. Define and obtain sign-off by Month 3 on user requirements for the data model (FI profiles, contacts, engagements, briefs and tasks), "
-  },
-  {
     "id": "adzuna-6002249889",
     "title": "IT Project Manager – Singapore",
     "company": "Trinity Consulting",
@@ -6522,6 +6522,22 @@
     "applyUrl": "https://www.adzuna.sg/details/6002248553?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "Able to grasp and understand business domain knowledge within a short timeframe. Plan, script, execute, prepare reports and statistics, communicate to users, and resolve all issues raised by users during UAT and operations. Management and coordination with external partners and v"
+  },
+  {
+    "id": "adzuna-6002476658",
+    "title": "IT Project Manager (Applications)",
+    "company": "ALTROCKS TECH PTE. LTD.",
+    "location": "Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "$1k - $2k",
+    "posted": "2026-12-13",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.adzuna.sg/details/6002476658?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "Manage end-to-end delivery of government application projects, including planning, execution, deployment, and post-go-live (Day 2) support Accountable for schedule, scope, risks, issues, and delivery outcome Lead cross-functional technical teams and partners in a regulated govern"
   },
   {
     "id": "adzuna-6002249868",
@@ -6570,38 +6586,6 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Program-Manager--Research---Insights_JR371287",
     "source": "workday",
     "description": "Program Manager, Research & Insights at Salesforce. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "mcf-43fb7d46a36ee50d4952ca5c153bc301",
-    "title": "IT Manager #82701",
-    "company": "ANRADUS PTE. LTD.",
-    "location": "Islandwide, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$5k - S$6k",
-    "posted": "2026-12-12",
-    "tags": [],
-    "category": "IT",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/manager-82701-anradus-43fb7d46a36ee50d4952ca5c153bc301",
-    "source": "mycareersfuture",
-    "description": "IT Manager #82701 at ANRADUS PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "mcf-134ab1aa4f376d8894c292b442db1492",
-    "title": "Senior IT Manager",
-    "company": "EAGLE MANPOWER RECRUITMENT PTE. LTD.",
-    "location": "ROBINSON 77, ROBINSON ROAD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "S$3k - S$6k",
-    "posted": "2026-12-12",
-    "tags": [],
-    "category": "IT",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/professional-services/senior-manager-soonnet-technology-134ab1aa4f376d8894c292b442db1492",
-    "source": "mycareersfuture",
-    "description": "Senior IT Manager at EAGLE MANPOWER RECRUITMENT PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-43d63634917b7bd0cce2458f48fede77",
@@ -6719,22 +6703,6 @@
     "description": "Mizuho Bank Singapore Branch is seeking an experienced IT risk professional for its IT Security & Risk Management section in the Singapore Administration Department. The role supports the bank’s IT risk framework, validates first-line controls, maintains the risk register and dev"
   },
   {
-    "id": "adzuna-6001067225",
-    "title": "Project Manager",
-    "company": "Hays",
-    "location": "Sydney CBD, Sydney",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-12",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.adzuna.com.au/details/6001067225?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Technology Project Manager - AU Federal Government Start: Jan 2027 Duration: 6 Months with extensions Rate: $800 - $850 Super daily Deliver technology projects and digital transformation initiatives within a federal government environment. We are seeking an experienced IT Project"
-  },
-  {
     "id": "adzuna-6000894438",
     "title": "IT Program Manager",
     "company": "Morfologica",
@@ -6801,7 +6769,7 @@
     "description": "Staff Software Engineer- Databricks AI at Databricks. Apply directly on the employer career page."
   },
   {
-    "id": "gh-okta-8378013",
+    "id": "gh-okta-8395428",
     "title": "Engineering Manager",
     "company": "Okta",
     "location": "Bengaluru",
@@ -6812,7 +6780,7 @@
     "posted": "2026-12-11",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8378013",
+    "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
     "source": "greenhouse",
     "description": "Engineering Manager at Okta. Apply directly on the employer career page."
   },
@@ -6949,6 +6917,22 @@
     "description": "Principal Software Engineer at Okta. Apply directly on the employer career page."
   },
   {
+    "id": "gh-okta-8229910",
+    "title": "Principal UI Software Engineer",
+    "company": "Okta",
+    "location": "Bengaluru, India",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-11",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229910",
+    "source": "greenhouse",
+    "description": "Principal UI Software Engineer at Okta. Apply directly on the employer career page."
+  },
+  {
     "id": "sr-Grab-744000166600129",
     "title": "Lead Technical Program Manager",
     "company": "Grab",
@@ -7011,6 +6995,22 @@
     "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000166576699",
     "source": "smartrecruiters",
     "description": "Senior Site Reliability Engineer at Grab. Apply on the employer SmartRecruiters page."
+  },
+  {
+    "id": "mcf-0a100da2c48a3f940d8e39d3d7ee1063",
+    "title": "Product Manager",
+    "company": "IDC TECHNOLOGIES (SINGAPORE) PTE. LTD.",
+    "location": "GB BUILDING, CECIL STREET, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$12k - S$15k",
+    "posted": "2026-12-11",
+    "tags": [],
+    "category": "Product",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-idc-technologies-0a100da2c48a3f940d8e39d3d7ee1063",
+    "source": "mycareersfuture",
+    "description": "Product Manager at IDC TECHNOLOGIES (SINGAPORE) PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-b1a1912d9400e4f57eecd48b1f12d054",
@@ -7693,6 +7693,22 @@
     "description": "Tech Lead /Sr. Principal Engineer (L6) at Twilio. Apply directly on the employer career page."
   },
   {
+    "id": "gh-elastic-8433032",
+    "title": "Senior Partner Solutions Architect",
+    "company": "Elastic",
+    "location": "Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-09",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032",
+    "source": "greenhouse",
+    "description": "Senior Partner Solutions Architect at Elastic. Apply directly on the employer career page."
+  },
+  {
     "id": "ashby-snowflake-c82c0fbd-8d59-4a07-8023-3f559acf9c19",
     "title": "Senior Solutions Engineer",
     "company": "Snowflake",
@@ -7707,6 +7723,22 @@
     "applyUrl": "https://jobs.ashbyhq.com/snowflake/c82c0fbd-8d59-4a07-8023-3f559acf9c19",
     "source": "ashby",
     "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a "
+  },
+  {
+    "id": "mcf-276422ccf2e0b89e61787983adbe6d5d",
+    "title": "[Contract] IT Manager",
+    "company": "BUSINESS CHINA",
+    "location": "SINGAPORE CHINESE CULTURAL CENTRE, STRAITS BOULEVARD, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$5k - S$6k",
+    "posted": "2026-12-09",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/admin/contract-manager-business-china-276422ccf2e0b89e61787983adbe6d5d",
+    "source": "mycareersfuture",
+    "description": "[Contract] IT Manager at BUSINESS CHINA (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-86e28670d622285914ebbf3ff61689e1",
@@ -7741,6 +7773,22 @@
     "description": "IT Project Manager at RADIANT NETWORK PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
+    "id": "mcf-eb0a4d53709aa2574fc4c3f2f14815ff",
+    "title": "Head of IT (Logistics/ CargoWise/ Regional) - JL18",
+    "company": "TRUST RECRUIT PTE. LTD.",
+    "location": "TWENTY ANSON, ANSON ROAD, D02 Anson, Tanjong Pagar, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "S$10k - S$18k",
+    "posted": "2026-12-09",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/head-jl18-trust-recruit-eb0a4d53709aa2574fc4c3f2f14815ff",
+    "source": "mycareersfuture",
+    "description": "Head of IT (Logistics/ CargoWise/ Regional) - JL18 at TRUST RECRUIT PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
     "id": "mcf-67ae7610c49dd8b5890ad7931b20d0d6",
     "title": "[0580] Head of IT Digital Transformation  [AI / Data Strategy / IT Governance] - Woodlands / 5 days / $6.6k",
     "company": "THE SUPREME HR ADVISORY PTE. LTD.",
@@ -7759,38 +7807,6 @@
     "description": "[0580] Head of IT Digital Transformation  [AI / Data Strategy / IT Governance] - Woodlands / 5 days / $6.6k at THE SUPREME HR ADVISORY PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
-    "id": "mcf-eb0a4d53709aa2574fc4c3f2f14815ff",
-    "title": "Head of IT (Logistics/ CargoWise/ Regional) - JL18",
-    "company": "TRUST RECRUIT PTE. LTD.",
-    "location": "TWENTY ANSON, ANSON ROAD, D02 Anson, Tanjong Pagar, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "S$10k - S$18k",
-    "posted": "2026-12-09",
-    "tags": [],
-    "category": "IT",
-    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/head-jl18-trust-recruit-eb0a4d53709aa2574fc4c3f2f14815ff",
-    "source": "mycareersfuture",
-    "description": "Head of IT (Logistics/ CargoWise/ Regional) - JL18 at TRUST RECRUIT PTE. LTD. (MyCareersFuture Singapore)."
-  },
-  {
-    "id": "adzuna-5995717527",
-    "title": "Senior Software Engineer",
-    "company": "COREWEAVE SINGAPORE PTE. LTD.",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$2k - $2k",
-    "posted": "2026-12-09",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.sg/details/5995717527?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "What You’ll Do: Inference Platform Team The Inference team builds and operates CoreWeave’s Kubernetes-native inference platform, powering low-latency, high-throughput AI workloads at massive scale. The team is responsible for request routing, scheduling, GPU resource management, "
-  },
-  {
     "id": "adzuna-5995716057",
     "title": "IT Project Manager (Hotels)",
     "company": "Resorts World Sentosa",
@@ -7805,38 +7821,6 @@
     "applyUrl": "https://www.adzuna.sg/details/5995716057?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "We are seeking a customer-focused, collaborative, and impact-driven Project Manager to join our team. This role is responsible for leading the end-to-end delivery of diverse IT projects, from planning and execution through to quality assurance and closure, while managing scope, r"
-  },
-  {
-    "id": "adzuna-5995713963",
-    "title": "IT Director",
-    "company": "Panasonic Asia Pacific Pte Ltd",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "$2k - $4k",
-    "posted": "2026-12-09",
-    "tags": [],
-    "category": "IT",
-    "applyUrl": "https://www.adzuna.sg/details/5995713963?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Job Description: Panasonic Corp Group IT Strategy & Transformation in APAC Lead IT and digital strategy and transformation initiatives across APAC Panasonic Corp (PC), align global and regional business priorities and digital priorities. Partner with APAC Panasonic Corp co, Manag"
-  },
-  {
-    "id": "adzuna-5994792974",
-    "title": "Senior Software Engineer",
-    "company": "TFE Hotels",
-    "location": "Ultimo, Sydney",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-09",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.com.au/details/5994792974?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Build the technology transforming a global hotel groupAt TFE Hotels, we're proud to be one of Australia's leading global hospitality groups. We combine local spirit with international opportunity. We're passionate about people and the experiences we create together, where individ"
   },
   {
     "id": "adzuna-5994785521",
@@ -7887,6 +7871,24 @@
     "description": "Employment Type: Full Time, 2 Year Fixed-Term opportunity. Remuneration: Level 9: From $153,933 17% superannuation and leave loading Location: Randwick, NSW About UNSW At UNSW, we pride ourselves on being a workplace where the best people come to do their best work. We aspire to "
   },
   {
+    "id": "gh-okx-8197696003",
+    "title": "Senior Management, Platform & Infrastructure Audit",
+    "company": "OKX",
+    "location": "Singapore, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-08",
+    "tags": [
+      "Infra"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8197696003",
+    "source": "greenhouse",
+    "description": "Senior Management, Platform & Infrastructure Audit at OKX. Apply directly on the employer career page."
+  },
+  {
     "id": "gh-okx-6656607003",
     "title": "Senior Software Engineer, Trading Services",
     "company": "OKX",
@@ -7919,22 +7921,6 @@
     "description": "Senior Staff Software Engineer, Trading Service (Retail Trading) at OKX. Apply directly on the employer career page."
   },
   {
-    "id": "gh-okx-6610645003",
-    "title": "Senior Staff Software Engineer, Trading Services",
-    "company": "OKX",
-    "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-08",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/6610645003",
-    "source": "greenhouse",
-    "description": "Senior Staff Software Engineer, Trading Services at OKX. Apply directly on the employer career page."
-  },
-  {
     "id": "gh-alpaca-6186916004",
     "title": "Senior DevOps Engineer",
     "company": "Alpaca",
@@ -7953,24 +7939,6 @@
     "description": "Senior DevOps Engineer at Alpaca. Apply directly on the employer career page."
   },
   {
-    "id": "gh-coinbase-8167571",
-    "title": "Staff Software Engineer, Security Platform",
-    "company": "Coinbase",
-    "location": "Remote - India",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-08",
-    "tags": [
-      "Security"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571",
-    "source": "greenhouse",
-    "description": "Staff Software Engineer, Security Platform at Coinbase. Apply directly on the employer career page."
-  },
-  {
     "id": "gh-elastic-8382575",
     "title": "Principal Solution Architect",
     "company": "Elastic",
@@ -7985,22 +7953,6 @@
     "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8382575&gh_jid=8382575",
     "source": "greenhouse",
     "description": "Principal Solution Architect at Elastic. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-elastic-8226083",
-    "title": "Senior Partner Solutions Architect",
-    "company": "Elastic",
-    "location": "Bangalore, India",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-08",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
-    "source": "greenhouse",
-    "description": "Senior Partner Solutions Architect at Elastic. Apply directly on the employer career page."
   },
   {
     "id": "gh-elastic-8166580",
@@ -8037,6 +7989,22 @@
     "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8156239&gh_jid=8156239",
     "source": "greenhouse",
     "description": "Senior Solution Architect Security Specialist at Elastic. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-elastic-8111756",
+    "title": "Senior Solutions Architect",
+    "company": "Elastic",
+    "location": "Mumbai, India",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-08",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8111756&gh_jid=8111756",
+    "source": "greenhouse",
+    "description": "Senior Solutions Architect at Elastic. Apply directly on the employer career page."
   },
   {
     "id": "gh-elastic-8068023",
@@ -8085,22 +8053,6 @@
     "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8234586",
     "source": "greenhouse",
     "description": "Lead, Technical Services Engineer - Partners at MongoDB. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-mongodb-8205437",
-    "title": "Principal Partner Specialist",
-    "company": "MongoDB",
-    "location": "Sydney",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-08",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8205437",
-    "source": "greenhouse",
-    "description": "Principal Partner Specialist at MongoDB. Apply directly on the employer career page."
   },
   {
     "id": "gh-mongodb-8121701",
@@ -8167,6 +8119,22 @@
     "description": "Senior Technical Services Engineer at MongoDB. Apply directly on the employer career page."
   },
   {
+    "id": "gh-mongodb-8455619",
+    "title": "Staff Engineer",
+    "company": "MongoDB",
+    "location": "Bengaluru",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-08",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8455619",
+    "source": "greenhouse",
+    "description": "Staff Engineer at MongoDB. Apply directly on the employer career page."
+  },
+  {
     "id": "gh-mongodb-8304154",
     "title": "Staff Forward Deployed AI Engineer",
     "company": "MongoDB",
@@ -8197,6 +8165,22 @@
     "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000165907339",
     "source": "smartrecruiters",
     "description": "Engineering Manager, Developer Platform (CI/CD & Deployment) at Grab. Apply on the employer SmartRecruiters page."
+  },
+  {
+    "id": "mcf-fb7bad173b0e4fe979ecdb46b6a01d7f",
+    "title": "IT MANAGER",
+    "company": "KOUBEI HUNTER PTE. LTD.",
+    "location": "PEOPLE'S PARK CENTRE, UPPER CROSS STREET, D01 Marina, Raffles Place, People's Park, Cecil, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$10k - S$15k",
+    "posted": "2026-12-08",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/consulting/manager-koubei-hunter-fb7bad173b0e4fe979ecdb46b6a01d7f",
+    "source": "mycareersfuture",
+    "description": "IT MANAGER at KOUBEI HUNTER PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
     "id": "mcf-c557cda589cbe6307cf128723679dd25",
@@ -8425,6 +8409,22 @@
     "description": "Senior AI Engineer at Delivery Hero. Apply on the employer SmartRecruiters page."
   },
   {
+    "id": "mcf-db04b2003d5e4903cf92085ff8063fab",
+    "title": "Senior Software Engineer",
+    "company": "COREWEAVE SINGAPORE PTE. LTD.",
+    "location": "SOUTH BEACH TOWER, BEACH ROAD, D07 Middle Road, Golden Mile, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$21k - S$35k",
+    "posted": "2026-12-07",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-coreweave-singapore-db04b2003d5e4903cf92085ff8063fab",
+    "source": "mycareersfuture",
+    "description": "Senior Software Engineer at COREWEAVE SINGAPORE PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
     "id": "mcf-2b33c5307e77623e0b2cd525c07c4a1f",
     "title": "IT MANAGER",
     "company": "CORVANTA TRADING PTE. LTD.",
@@ -8505,22 +8505,6 @@
     "description": "Our Client, an established healthcare services provider in Singapore, is seeking a Head of IT to lead its organisation-wide technology agenda. Bringing together IT strategy, digital transformation and operational delivery, this role offers the opportunity to strengthen the techno"
   },
   {
-    "id": "adzuna-5993048439",
-    "title": "IT Director",
-    "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "$2k - $3k",
-    "posted": "2026-12-07",
-    "tags": [],
-    "category": "IT",
-    "applyUrl": "https://www.adzuna.sg/details/5993048439?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Job Summary IT Director is responsible for leading the organization's technology strategy, IT operations, infrastructure, cybersecurity, and digital transformation initiatives. The role ensures that technology systems support business objectives while maintaining security, effici"
-  },
-  {
     "id": "adzuna-5993820786",
     "title": "IT Project Manager",
     "company": "Mindlance",
@@ -8532,7 +8516,7 @@
     "posted": "2026-12-07",
     "tags": [],
     "category": "Program",
-    "applyUrl": "https://www.adzuna.com/land/ad/5993820786?se=QjBHbF778RGDYYfaVJH30w&utm_medium=api&utm_source=538ab1e3&v=28B1540E68139F137D159B855030C9EFE53650A7",
+    "applyUrl": "https://www.adzuna.com/land/ad/5993820786?se=hr_QuiX88RGzoc3Ci-or1Q&utm_medium=api&utm_source=538ab1e3&v=28B1540E68139F137D159B855030C9EFE53650A7",
     "source": "adzuna",
     "description": "Position: IT Project Manager (PM5) Location: Springfield, MA – Hybrid (3 days onsite per week) Other Locations: Boston, MA / New York, NY Duration: Through December 2027, with possible extension We are seeking an experienced IT Project Manager to support a large-scale Service Mod"
   },
@@ -8711,22 +8695,6 @@
     "applyUrl": "https://www.adzuna.sg/details/5990592963?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "Senior IT Project Manager – AI & Data Transformation Role Overview We are seeking an experienced IT Project Manager to lead the end-to-end delivery of complex, high-impact AI and Data initiatives across a regional banking environment. The successful candidate will work closely wi"
-  },
-  {
-    "id": "adzuna-5990790004",
-    "title": "IT Project Manager",
-    "company": "AMARIS ACT PTE. LTD.",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$1k - $2k",
-    "posted": "2026-12-05",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.adzuna.sg/details/5990790004?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "We are looking for an experienced IT Project Manager to join our team in Singapore. In this role, you will manage end-to-end IT infrastructure and transformation projects, working closely with global technical teams, external service providers, and business stakeholders. You will"
   },
   {
     "id": "adzuna-5990587403",
@@ -9007,6 +8975,22 @@
     "description": "Senior Technical Solutions Engineer (Platform) at Databricks. Apply directly on the employer career page."
   },
   {
+    "id": "gh-databricks-8462811002",
+    "title": "Sr.Staff Software Engineer- Network Platform",
+    "company": "Databricks",
+    "location": "Bengaluru, India",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-04",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
+    "source": "greenhouse",
+    "description": "Sr.Staff Software Engineer- Network Platform at Databricks. Apply directly on the employer career page."
+  },
+  {
     "id": "ashby-snowflake-1c3a8667-bf11-4091-b8e5-2ffcf1d19734",
     "title": "Principal Solutions Architect, Migrations",
     "company": "Snowflake",
@@ -9100,7 +9084,7 @@
     "posted": "2026-12-04",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://www.adzuna.sg/land/ad/5988258695?se=KAUQZl778RGbgvKzirB6aA&utm_medium=api&utm_source=538ab1e3&v=20BD41A5E39B4CD135B2F7098FE500153EABB85E",
+    "applyUrl": "https://www.adzuna.sg/land/ad/5988258695?se=9AkbpCX88RGDYYfaVJH30w&utm_medium=api&utm_source=538ab1e3&v=20BD41A5E39B4CD135B2F7098FE500153EABB85E",
     "source": "adzuna",
     "description": "Services provides global solutions that help corporations, financial institutions, public sector, and commercial clients optimize operations and drive their business forward. Through our five business lines - Liquidity Management Services, Payments, Trade & Working Capital Soluti"
   },
@@ -9151,22 +9135,6 @@
     "applyUrl": "https://www.adzuna.com.au/details/5988627974?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "Who we are… ELMO’s mission is to get Australia and New Zealand’s workforce ready for what’s next. Founded in 2002, ELMO Software is the trusted provider of HR and payroll technology to 2,000 organisations and over a million end users across Australia and New Zealand. ELMO is The "
-  },
-  {
-    "id": "adzuna-5988261409",
-    "title": "Product Manager",
-    "company": "Husqvarna Group",
-    "location": "Australia",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-04",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.adzuna.com.au/details/5988261409?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Last date to apply: 17 December 2026 Are you passionate about products, people and finding opportunities for growth? Husqvarna is a premium brand and a leader in construction products. Established more than 337 years ago, the organisation is recognised for innovation, high-qualit"
   },
   {
     "id": "adzuna-5989391663",
@@ -9235,6 +9203,22 @@
     "description": "Senior/Staff Backend Engineer (IC4) at Wise. Apply on the employer SmartRecruiters page."
   },
   {
+    "id": "mcf-feb42f2a45d343b67b2cb6ac574319ef",
+    "title": "IT MANAGER",
+    "company": "OCEAN GRAND SEAFOOD PTE. LTD.",
+    "location": "JURONG FOOD HUB, JALAN TEPONG, D22 Jurong, Jurong Island, Tuas, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$6k - S$9k",
+    "posted": "2026-12-03",
+    "tags": [],
+    "category": "IT",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/manager-ocean-grand-seafood-feb42f2a45d343b67b2cb6ac574319ef",
+    "source": "mycareersfuture",
+    "description": "IT MANAGER at OCEAN GRAND SEAFOOD PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
     "id": "mcf-9b6ecbd8d16c42a1bfface650b71760d",
     "title": "IT Project Manager",
     "company": "INTUIT RECRUITMENT PTE. LTD.",
@@ -9278,7 +9262,7 @@
     "posted": "2026-12-03",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://www.adzuna.sg/land/ad/5986458077?se=KAUQZl778RGbgvKzirB6aA&utm_medium=api&utm_source=538ab1e3&v=2D65C3814E0D6AFFD1948FDBCF9A4D7E392A5368",
+    "applyUrl": "https://www.adzuna.sg/land/ad/5986458077?se=9AkbpCX88RGDYYfaVJH30w&utm_medium=api&utm_source=538ab1e3&v=2D65C3814E0D6AFFD1948FDBCF9A4D7E392A5368",
     "source": "adzuna",
     "description": "Company: 1011 United Overseas Bank Ltd About UOB United Overseas Bank Limited (UOB) is a leading bank in ASEAN with a global network in Southeast Asia, Asia Pacific, Europe and North America. Operating through our head office in Singapore and banking subsidiaries in China, Indone"
   },
@@ -9297,22 +9281,6 @@
     "applyUrl": "https://www.adzuna.sg/details/5987297857?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "About the role PatSnap builds AI products that help R&D and intellectual property teams make decisions using scientific literature, patents, and technical data. We’re hiring a Product Manager in Singapore to build AI agents for materials scientists and R&D engineers. A customer m"
-  },
-  {
-    "id": "adzuna-5987298401",
-    "title": "IT Project Manager: AI-Driven Delivery & Stakeholders",
-    "company": "Foresight Edge",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$1k - $2k",
-    "posted": "2026-12-03",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.adzuna.sg/details/5987298401?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Foresight Edge in Singapore is seeking a Senior Project Manager to lead technology and business initiatives from initiation to closure. You will own scope, schedule, budget, risk and stakeholder communications, and collaborate with business users, technical teams and vendors to d"
   },
   {
     "id": "adzuna-5987294848",
@@ -9543,6 +9511,22 @@
     "description": "Senior Software Engineer at Grab. Apply on the employer SmartRecruiters page."
   },
   {
+    "id": "mcf-71120c2beb2b98b63d567dd0590a0ccb",
+    "title": "IT Project Manager",
+    "company": "AMARIS ACT PTE. LTD.",
+    "location": "INTERNATIONAL PLAZA, ANSON ROAD, D02 Anson, Tanjong Pagar, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$8k - S$10k",
+    "posted": "2026-12-02",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-amaris-act-71120c2beb2b98b63d567dd0590a0ccb",
+    "source": "mycareersfuture",
+    "description": "IT Project Manager at AMARIS ACT PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
     "id": "mcf-4e1dbb2333c3a6bebb7e31f935dfd43b",
     "title": "IT Director (AI and Cybersecurity)",
     "company": "AZTECH TECHNOLOGIES PTE. LTD.",
@@ -9591,6 +9575,22 @@
     "applyUrl": "https://www.adzuna.sg/details/5985730444?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "ScienTec Consulting Pte. Ltd. is seeking an IT Project Manager to drive the successful delivery of government application projects in Singapore. You will manage end-to-end activities, oversee vendors, and ensure timely delivery within budget in an agile, collaborative environment"
+  },
+  {
+    "id": "adzuna-5985979945",
+    "title": "Senior Software Engineer",
+    "company": "Talenza",
+    "location": "The Rocks, Sydney",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "$0k - $0k",
+    "posted": "2026-12-02",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.adzuna.com.au/details/5985979945?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "Senior Full Stack Engineer This newly created role offers the opportunity to work on a greenfields digital initiative and play a key role in their digital transformation, working alongside high-performing squads to deliver scalable full stack solutions - Multiple roles. Role: Sen"
   },
   {
     "id": "adzuna-5984901700",
@@ -9773,6 +9773,22 @@
     "description": "Lead Technical Program Manager, Markets Technology at JPMORGAN CHASE BANK, N.A. (MyCareersFuture Singapore)."
   },
   {
+    "id": "mcf-c921f8a2f3655fb41ec9b7375c6c50bf",
+    "title": "IT Project Manager",
+    "company": "THE EDGE CONTRACTING SERVICES PTE. LTD.",
+    "location": "Islandwide, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$8k - S$10k",
+    "posted": "2026-12-01",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-edge-contracting-services-c921f8a2f3655fb41ec9b7375c6c50bf",
+    "source": "mycareersfuture",
+    "description": "IT Project Manager at THE EDGE CONTRACTING SERVICES PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
     "id": "mcf-75d6d35e69321baf2f7d1a598dc937f8",
     "title": "[0580] Head of Digital Transformation & IT [AI / Data Strategy / IT Governance] - Woodlands / 5 days / $6.6k",
     "company": "THE SUPREME HR ADVISORY PTE. LTD.",
@@ -9919,6 +9935,22 @@
     "description": "Software Engineering Lead at WorldQuant. Apply directly on the employer career page."
   },
   {
+    "id": "mcf-76834cd1b50cb1571d036353b9ccf883",
+    "title": "IT Project Manager",
+    "company": "HELIUS TECHNOLOGIES PTE. LTD.",
+    "location": "Islandwide, Singapore",
+    "region": "APAC",
+    "type": "Contract",
+    "level": "Senior",
+    "salary": "S$6k - S$9k",
+    "posted": "2026-11-30",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/project-manager-helius-technologies-76834cd1b50cb1571d036353b9ccf883",
+    "source": "mycareersfuture",
+    "description": "IT Project Manager at HELIUS TECHNOLOGIES PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
     "id": "adzuna-5983039087",
     "title": "Senior Software Engineer",
     "company": "Novus Technologies",
@@ -10053,6 +10085,22 @@
     "description": "Senior Software Engineer, Mobile (iOS) at Grab. Apply on the employer SmartRecruiters page."
   },
   {
+    "id": "adzuna-5981924873",
+    "title": "Senior Software Engineer",
+    "company": "Wenco International Mining Systems",
+    "location": "Eight Mile Plains, Brisbane",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-11-29",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.adzuna.com.au/details/5981924873?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "Wenco has R&D offices located in Australia, Canada and Chile. This role is based in the Wenco R&D Lab in Brisbane, Australia. Role Overview We're seeking a skilled Software Engineer to join our Safety product line team. We're a team of experienced engineers with extensive product"
+  },
+  {
     "id": "adzuna-5981926505",
     "title": "Head of IT Applications",
     "company": "Allura Partners",
@@ -10181,22 +10229,6 @@
     "applyUrl": "https://www.adzuna.com.au/details/5980819606?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "Brand management at a global medtech leader, with work that matters $127K super $15.5K car allowance 15% bonus Strong support from your manager, a close team and an engaged sales team Would you rather market products that make a real difference in people's lives? Our client is a "
-  },
-  {
-    "id": "adzuna-5980902936",
-    "title": "IT Project Manager",
-    "company": "Civeo",
-    "location": "Sydney, Sydney Region",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-11-28",
-    "tags": [],
-    "category": "Program",
-    "applyUrl": "https://www.adzuna.com.au/details/5980902936?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Description Position Overview Civeo is seeking an experienced IT Project Manager to lead the successful delivery of technology and software deployment projects across our business. Reporting to the Manager, Global IT PMO, you will manage projects across the full lifecycle, from p"
   },
   {
     "id": "adzuna-5981696781",
@@ -10541,6 +10573,24 @@
     "description": "Lead Software Engineer, Backend - Business Platform at Grab. Apply on the employer SmartRecruiters page."
   },
   {
+    "id": "wd-dbs--job-Singapore---East-SVP---VP--Specialist--Technology-Risk--Cybersecurity---Ris",
+    "title": "SVP / VP, Specialist, Technology Risk (Cybersecurity), Risk Management Group",
+    "company": "DBS",
+    "location": "Singapore - East",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-11-25",
+    "tags": [
+      "Security"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---East/SVP---VP--Specialist--Technology-Risk--Cybersecurity---Risk-Management-Group_WD90954",
+    "source": "workday",
+    "description": "SVP / VP, Specialist, Technology Risk (Cybersecurity), Risk Management Group at DBS. Apply on the employer Workday careers page."
+  },
+  {
     "id": "mcf-eafd5caa41b202a5c631a4e8533d4107",
     "title": "IT Project Manager",
     "company": "DZH INTERNATIONAL PTE. LTD.",
@@ -10621,26 +10671,10 @@
     "description": "About the Team Anduril’s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding t"
   },
   {
-    "id": "adzuna-5977856651",
-    "title": "Senior Software Engineer",
-    "company": "Lockheed Martin",
-    "location": "Mawson Lakes, Salisbury Area",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-11-25",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.com.au/details/5977856651?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "The Opportunity Join Lockheed Martin Australia as a Senior Software Engineer supporting AIR6500, a program connecting Australian Defence Force capabilities through an integrated air and missile defence system. Working within our Software Engineering Support team, you'll lead tech"
-  },
-  {
-    "id": "gh-straitsx-5014686101",
+    "id": "gh-straitsx-5034413101",
     "title": "Senior Product Manager, Treasury",
     "company": "StraitsX",
-    "location": "Jakarta, Jakarta, Indonesia",
+    "location": "Singapore",
     "region": "APAC",
     "type": "Permanent",
     "level": "Senior",
@@ -10648,7 +10682,7 @@
     "posted": "2026-11-24",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5014686101",
+    "applyUrl": "https://job-boards.eu.greenhouse.io/straitsx/jobs/5034413101",
     "source": "greenhouse",
     "description": "Senior Product Manager, Treasury at StraitsX. Apply directly on the employer career page."
   },
@@ -10783,6 +10817,24 @@
     "description": "IT Manager at YGF BLESSING PTE. LTD. (MyCareersFuture Singapore)."
   },
   {
+    "id": "mcf-3bee2464eba24376c39b54f05f80fcc6",
+    "title": "Assistant IT Manager (Infrastructure)",
+    "company": "BACHA COFFEE PTE. LTD.",
+    "location": "KING'S CENTRE, HAVELOCK ROAD, D03 Queenstown, Bukit Merah, Tiong Bahru, Singapore",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "S$5k - S$6k",
+    "posted": "2026-11-23",
+    "tags": [
+      "Infra"
+    ],
+    "category": "IT",
+    "applyUrl": "https://www.mycareersfuture.gov.sg/job/information-technology/assistant-manager-bacha-coffee-3bee2464eba24376c39b54f05f80fcc6",
+    "source": "mycareersfuture",
+    "description": "Assistant IT Manager (Infrastructure) at BACHA COFFEE PTE. LTD. (MyCareersFuture Singapore)."
+  },
+  {
     "id": "mcf-412ddddb6609d87ea7847f8aaa5e2cb3",
     "title": "HEAD OF IT | HEALTHCARE SERVICES",
     "company": "PAN & COMPANY PTE. LTD.",
@@ -10863,6 +10915,40 @@
     "description": "Amer Sports ANZ is seeking a Head of IT to lead the ANZ IT function and enable growth for our brands in Australia and New Zealand. You will drive the technology roadmap across ecommerce, retail, omni-channel and CRM, partnering with business leaders to deliver scalable solutions."
   },
   {
+    "id": "wd-dbs--job-Singapore---East-AVP--Data-Platform-Customer-Success-Specialist--Customer-E",
+    "title": "AVP, Data Platform Customer Success Specialist, Customer Enablement & User Outreach, Data Platform, Group Technology",
+    "company": "DBS",
+    "location": "Singapore - East",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-11-21",
+    "tags": [
+      "Data"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Singapore---East/AVP--Data-Platform-Customer-Success-Specialist--Customer-Enablement---User-Outreach--Data-Platform--Group-Technology_WD89775-1",
+    "source": "workday",
+    "description": "AVP, Data Platform Customer Success Specialist, Customer Enablement & User Outreach, Data Platform, Group Technology at DBS. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-dbs--job-Taipei-AVP--Project-Manager--Project-Management---Business-Support--T-O-WD8",
+    "title": "VP, Project Manager, Project Management & Business Support, T&O",
+    "company": "DBS",
+    "location": "Taipei",
+    "region": "APAC",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-11-21",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Taipei/AVP--Project-Manager--Project-Management---Business-Support--T-O_WD86450",
+    "source": "workday",
+    "description": "VP, Project Manager, Project Management & Business Support, T&O at DBS. Apply on the employer Workday careers page."
+  },
+  {
     "id": "adzuna-5973946146",
     "title": "PRINCIPAL ENGINEER/ SENIOR SOFTWARE ENGINEER",
     "company": "GETECH AUTOMATION PTE LTD",
@@ -10909,22 +10995,6 @@
     "applyUrl": "https://www.adzuna.sg/details/5973946629?utm_medium=api&utm_source=538ab1e3",
     "source": "adzuna",
     "description": "HG Metal Manufacturing Limited is seeking a seasoned IT leader to shape and execute the company’s technology strategy in Singapore. The role advances ERP (Oracle NetSuite) deployment, cloud and security governance, and data protection across the business. You will manage a small "
-  },
-  {
-    "id": "adzuna-5973500272",
-    "title": "Senior Software Engineer",
-    "company": "Talenza",
-    "location": "Melbourne, Melbourne Region",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$170k - $170k",
-    "posted": "2026-11-21",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.com.au/details/5973500272?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Senior Software Engineer Up to $170,000 Superannuation Melbourne (Eastern Suburbs) - 2 days in office Talenza is partnering with a large, purpose-led organisation in the healthcare services space to find a Senior Software Engineer to join a high-performing engineering team. You'l"
   },
   {
     "id": "adzuna-5973910596",
@@ -11039,102 +11109,6 @@
     "description": "Amer Sports ANZ is seeking a Head of IT to lead the IT function across Australia and New Zealand, driving technology strategy for ecommerce, retail and omnichannel growth. You will oversee ERP, CRM, POS, data analytics, and automation initiatives while partnering with regional an"
   },
   {
-    "id": "ashby-notion-499868d5-70d0-4a7f-9b26-9ae64a536034",
-    "title": "Manager, Forward Deployed Architect, Japan & Korea",
-    "company": "Notion",
-    "location": "Tokyo, Japan ",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-11-20",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://jobs.ashbyhq.com/notion/499868d5-70d0-4a7f-9b26-9ae64a536034",
-    "source": "ashby",
-    "description": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmente"
-  },
-  {
-    "id": "adzuna-5971909640",
-    "title": "Software Senior Engineer",
-    "company": "Dell Technologies",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-11-20",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.sg/details/5971909640?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Description Software Senior Engineer, Software Engineering The Software Engineering team delivers next-generation software application enhancements and new products for a changing world. Working at the cutting edge, we design and develop software for platforms, peripherals, appli"
-  },
-  {
-    "id": "adzuna-5973002976",
-    "title": "Software Senior Engineer",
-    "company": "Dell Inc.",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$1k - $2k",
-    "posted": "2026-11-20",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.sg/details/5973002976?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Software Senior Engineer, Software Engineering The Software Engineering team delivers next-generation software application enhancements and new products for a changing world. Working at thecutting edge, we design and develop software for platforms, peripherals,applicationsand dia"
-  },
-  {
-    "id": "adzuna-5973001046",
-    "title": "Senior Software Engineer",
-    "company": "Singapore Technologies Engineering Ltd",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$1k - $2k",
-    "posted": "2026-11-20",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.adzuna.sg/details/5973001046?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "ST Engineering is a global technology, defence, and engineering group with offices across Asia, Europe, the Middle East, and the U.S., serving customers in more than 100 countries. The Group uses technology and innovation to solve real-world problems and improve lives through its"
-  },
-  {
-    "id": "adzuna-5972990055",
-    "title": "Product Manager (CIO) New Government Technology Agency | InfoComm, Technology, New Media Communications Easy Apply 20 hours ago",
-    "company": "Tech",
-    "location": "Singapore",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "$1k - $2k",
-    "posted": "2026-11-20",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.adzuna.sg/details/5972990055?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "The Government Technology Agency (GovTech) is the lead agency driving Singapore’s Smart Nation initiatives and public sector digital transformation. As the Centre of Excellence for Infocomm Technology and Smart Systems (ICT & SS), GovTech develops the Singapore Government’s capab"
-  },
-  {
-    "id": "adzuna-5972688528",
-    "title": "Product Manager",
-    "company": "Hays",
-    "location": "Sydney CBD, Sydney",
-    "region": "APAC",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-11-20",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://www.adzuna.com.au/details/5972688528?utm_medium=api&utm_source=538ab1e3",
-    "source": "adzuna",
-    "description": "Product Manager / Owner Your new company An exciting opportunity has become available to join a large-scale national digital health environment focused on improving connected healthcare across Australia. You’ll work within a multidisciplinary digital solutions function delivering"
-  },
-  {
     "id": "wd-ocbc--job-OCBC-Macau-Credit-Risk-Manager-JR00011110",
     "title": "Wholesale Credit Risk Manager",
     "company": "OCBC",
@@ -11143,7 +11117,7 @@
     "type": "Permanent",
     "level": "Senior",
     "salary": "Competitive",
-    "posted": "2026-12-19",
+    "posted": "2026-12-20",
     "tags": [],
     "category": "Compliance",
     "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Macau/Credit-Risk-Manager_JR00011110",
@@ -11151,10 +11125,28 @@
     "description": "Wholesale Credit Risk Manager at OCBC. Apply on the employer Workday careers page."
   },
   {
-    "id": "gh-okx-8239244003",
+    "id": "remoteok-1139252",
+    "title": "IT & Compliance Operations Lead",
+    "company": "Ethena",
+    "location": "US Only",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "$90k - $120k",
+    "posted": "2026-12-19",
+    "tags": [
+      "programming"
+    ],
+    "category": "Compliance",
+    "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+    "source": "remoteok",
+    "description": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, ou"
+  },
+  {
+    "id": "gh-okx-8239243003",
     "title": "Senior Audit Manager, FinCrime",
     "company": "OKX",
-    "location": "New York, United States",
+    "location": "San Jose, California, United States",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -11162,7 +11154,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Compliance",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8239244003",
+    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8239243003",
     "source": "greenhouse",
     "description": "Senior Audit Manager, FinCrime at OKX. Apply directly on the employer career page."
   },
@@ -12409,10 +12401,10 @@
     "description": "Financial Crime and Investigations Lead - EU at Tide. Apply directly on the employer career page."
   },
   {
-    "id": "gh-samsara-8375338",
+    "id": "gh-samsara-8353662",
     "title": "Business SOX Compliance Manager",
     "company": "Samsara",
-    "location": "Remote - Canada",
+    "location": "Remote - US",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -12422,7 +12414,7 @@
       "Compliance"
     ],
     "category": "Compliance",
-    "applyUrl": "https://www.samsara.com/company/careers/roles/8375338?gh_jid=8375338",
+    "applyUrl": "https://www.samsara.com/company/careers/roles/8353662?gh_jid=8353662",
     "source": "greenhouse",
     "description": "Business SOX Compliance Manager at Samsara. Apply directly on the employer career page."
   },
@@ -12499,6 +12491,24 @@
     "description": "The team works to solve compliance challenges for private capital firms, helping them navigate complex regulatory requirements. What you will do Conduct end-to-end KYC reviews across multiple jurisdictions Validate documentation and maintain audit-ready records Manage client rela"
   },
   {
+    "id": "adzuna-6005990124",
+    "title": "Head of KYC",
+    "company": "LJ Recruitment Limited",
+    "location": "Pode Hole, Spalding",
+    "region": "Global",
+    "type": "Contract",
+    "level": "Director",
+    "salary": "$70k - $70k",
+    "posted": "2026-12-16",
+    "tags": [
+      "KYC"
+    ],
+    "category": "Compliance",
+    "applyUrl": "https://www.adzuna.co.uk/jobs/details/6005990124?utm_medium=api&utm_source=538ab1e3",
+    "source": "adzuna",
+    "description": "Head of Compliance and KYC Department: Compliance / KYC Reporting to: COLP / Head of Compliance We are seeking an experienced Head of KYC to lead and oversee the firm's KYC, Customer Due Diligence (CDD) and wider financial crime compliance function. This is an excellent opportuni"
+  },
+  {
     "id": "adzuna-6006481051",
     "title": "Segment Risk Manager - Technology Governance",
     "company": "Huntington National Bank",
@@ -12510,7 +12520,7 @@
     "posted": "2026-12-16",
     "tags": [],
     "category": "Compliance",
-    "applyUrl": "https://www.adzuna.com/land/ad/6006481051?se=bH8nbV778RGbgvKzirB6aA&utm_medium=api&utm_source=538ab1e3&v=F6B1D2DC7770C55BE3AFBE846A5CAFD161A70E7E",
+    "applyUrl": "https://www.adzuna.com/land/ad/6006481051?se=ivvauyX88RGfLuwQO5t2CQ&utm_medium=api&utm_source=538ab1e3&v=F6B1D2DC7770C55BE3AFBE846A5CAFD161A70E7E",
     "source": "adzuna",
     "description": "Description Summary: The Segment Risk Manager - Technology Governance supports Information Technology Risk & Control (ITRC) activities and application governance across the Enterprise Payments application portfolio. This role is responsible for the day-to-day administration, moni"
   },
@@ -13244,10 +13254,10 @@
     "description": "Senior Machine Learning Engineer (Fraud) at Affirm. Apply directly on the employer career page."
   },
   {
-    "id": "gh-brex-8981481002",
+    "id": "gh-brex-8981484002",
     "title": "Director, Fraud Risk & Operations",
     "company": "Brex",
-    "location": "New York, New York, United States",
+    "location": "Seattle, Washington, United States",
     "region": "Global",
     "type": "Permanent",
     "level": "Director",
@@ -13257,7 +13267,7 @@
       "Fraud"
     ],
     "category": "Compliance",
-    "applyUrl": "https://www.brex.com/careers/8981481002?gh_jid=8981481002",
+    "applyUrl": "https://www.brex.com/careers/8981484002?gh_jid=8981484002",
     "source": "greenhouse",
     "description": "Director, Fraud Risk & Operations at Brex. Apply directly on the employer career page."
   },
@@ -13436,10 +13446,10 @@
     "description": "KYC Operations Senior Lead - Global Business at Wise. Apply on the employer SmartRecruiters page."
   },
   {
-    "id": "gh-okx-8014747003",
+    "id": "gh-okx-8016694003",
     "title": "Head of Marketing Compliance",
     "company": "OKX",
-    "location": "Remote Roles - EMEA",
+    "location": "EMEA; Remote Roles - EMEA",
     "region": "Global",
     "type": "Permanent",
     "level": "Director",
@@ -13449,15 +13459,15 @@
       "Compliance"
     ],
     "category": "Compliance",
-    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8014747003",
+    "applyUrl": "https://job-boards.greenhouse.io/okx/jobs/8016694003",
     "source": "greenhouse",
     "description": "Head of Marketing Compliance at OKX. Apply directly on the employer career page."
   },
   {
-    "id": "gh-airbnb-8358671",
+    "id": "gh-airbnb-8358646",
     "title": "Regulatory Strategy and Operations Lead, Cities",
     "company": "Airbnb",
-    "location": "Dublin, Ireland",
+    "location": "London, United Kingdom",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -13465,7 +13475,7 @@
     "posted": "2026-12-09",
     "tags": [],
     "category": "Compliance",
-    "applyUrl": "https://careers.airbnb.com/positions/8358671?gh_jid=8358671",
+    "applyUrl": "https://careers.airbnb.com/positions/8358646?gh_jid=8358646",
     "source": "greenhouse",
     "description": "Regulatory Strategy and Operations Lead, Cities at Airbnb. Apply directly on the employer career page."
   },
@@ -13976,10 +13986,10 @@
     "description": "Senior Compliance Associate at Coinbase. Apply directly on the employer career page."
   },
   {
-    "id": "gh-brex-8943780002",
+    "id": "gh-brex-8943620002",
     "title": "Senior GRC Engineer",
     "company": "Brex",
-    "location": "Seattle, Washington, United States",
+    "location": "New York, New York, United States",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -13987,7 +13997,7 @@
     "posted": "2026-12-02",
     "tags": [],
     "category": "Compliance",
-    "applyUrl": "https://www.brex.com/careers/8943780002?gh_jid=8943780002",
+    "applyUrl": "https://www.brex.com/careers/8943620002?gh_jid=8943620002",
     "source": "greenhouse",
     "description": "Senior GRC Engineer at Brex. Apply directly on the employer career page."
   },
@@ -14029,10 +14039,10 @@
     "description": "Compliance Manager, Card at Affirm. Apply directly on the employer career page."
   },
   {
-    "id": "gh-affirm-7821078003",
+    "id": "gh-affirm-7821076003",
     "title": "Manager, Fraud Operations",
     "company": "Affirm",
-    "location": "Remote Canada",
+    "location": "Remote US",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -14042,7 +14052,7 @@
       "Fraud"
     ],
     "category": "Compliance",
-    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7821078003",
+    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7821076003",
     "source": "greenhouse",
     "description": "Manager, Fraud Operations at Affirm. Apply directly on the employer career page."
   },
@@ -14146,7 +14156,7 @@
     "posted": "2026-12-01",
     "tags": [],
     "category": "Compliance",
-    "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5984739213?se=XinQaV778RGbgvKzirB6aA&utm_medium=api&utm_source=538ab1e3&v=831ECCBFFCA7764CFD41B5B2967D2E3F73F7B5B9",
+    "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5984739213?se=5lkEtSX88RGfLuwQO5t2CQ&utm_medium=api&utm_source=538ab1e3&v=831ECCBFFCA7764CFD41B5B2967D2E3F73F7B5B9",
     "source": "adzuna",
     "description": "IT & Information Security Risk Manager | London Market Insurance | Outside IR35 Location: London - 3 days onsite per week Duration: 6/9-month initial contract IR35 Status: £500 to £600 p/day Outside IR35 Start Date: 4th January 2027 onwards I'm currently supporting a leading Lond"
   },
@@ -14336,7 +14346,7 @@
       "Compliance"
     ],
     "category": "Compliance",
-    "applyUrl": "https://www.adzuna.com/land/ad/5977855694?se=HPqJbF778RGyXvd8pZbabg&utm_medium=api&utm_source=538ab1e3&v=F268BBFC4F88A21476A284229F1F1F0010BDF30E",
+    "applyUrl": "https://www.adzuna.com/land/ad/5977855694?se=1kdIuyX88RGfLuwQO5t2CQ&utm_medium=api&utm_source=538ab1e3&v=F268BBFC4F88A21476A284229F1F1F0010BDF30E",
     "source": "adzuna",
     "description": "Are you looking to power the next leap in the exciting world of advanced electronics? Do you want to help solve problems that drive success in the rapidly evolving technology and connectivity landscape? Then bring your problem-solving, passion, and creativity to help us power the"
   },
@@ -14392,72 +14402,20 @@
     "description": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmente"
   },
   {
-    "id": "gh-coinbase-8385963",
-    "title": "Credit Risk Manager",
-    "company": "Coinbase",
-    "location": "Remote - USA",
+    "id": "wd-dbs--job-Kwun-Tong-Assistant-Vice-President--Senior-Associate--Technology---Operatio",
+    "title": "Assistant Vice President/ Senior Associate, Operational Risk Management, Corporate Banking",
+    "company": "DBS",
+    "location": "Kwun Tong",
     "region": "Global",
     "type": "Permanent",
-    "level": "Senior",
+    "level": "Director",
     "salary": "Competitive",
-    "posted": "2026-11-20",
+    "posted": "2026-11-21",
     "tags": [],
     "category": "Compliance",
-    "applyUrl": "https://www.coinbase.com/careers/positions/8385963?gh_jid=8385963",
-    "source": "greenhouse",
-    "description": "Credit Risk Manager at Coinbase. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-robinhood-8399778",
-    "title": "Crypto Compliance Senior Lead",
-    "company": "Robinhood",
-    "location": "Denver, CO; Menlo Park, CA; New York, NY; Westlake, TX",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-11-20",
-    "tags": [
-      "Compliance"
-    ],
-    "category": "Compliance",
-    "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8399778?t=gh_src=&gh_jid=8399778",
-    "source": "greenhouse",
-    "description": "Crypto Compliance Senior Lead at Robinhood. Apply directly on the employer career page."
-  },
-  {
-    "id": "ashby-plaid-4ade9d79-433a-4098-ab23-88ace9dfb668",
-    "title": "Fraud Product Marketing Lead",
-    "company": "Plaid",
-    "location": "San Francisco HQ",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-11-20",
-    "tags": [
-      "Fraud"
-    ],
-    "category": "Compliance",
-    "applyUrl": "https://jobs.ashbyhq.com/plaid/4ade9d79-433a-4098-ab23-88ace9dfb668",
-    "source": "ashby",
-    "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tool"
-  },
-  {
-    "id": "wd-sggovterp--job-Paya-Lebar-Quarter--PLQ-2-Principal-Manager-JR-10000008698",
-    "title": "Principal Manager",
-    "company": "Singapore Public Service",
-    "location": "Paya Lebar Quarter -PLQ 2",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/Paya-Lebar-Quarter--PLQ-2/Principal-Manager_JR-10000008698",
+    "applyUrl": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Kwun-Tong/Assistant-Vice-President--Senior-Associate--Technology---Operations---Institutional-Banking-Group-Operations_WD89181",
     "source": "workday",
-    "description": "Principal Manager at Singapore Public Service. Apply on the employer Workday careers page."
+    "description": "Assistant Vice President/ Senior Associate, Operational Risk Management, Corporate Banking at DBS. Apply on the employer Workday careers page."
   },
   {
     "id": "wd-sggovterp--job-HDB-HUB-Lead-Software-Engineer---Software-Engineering-Manager-JR-1000005732",
@@ -14468,12 +14426,28 @@
     "type": "Permanent",
     "level": "Senior",
     "salary": "Competitive",
-    "posted": "2026-12-19",
+    "posted": "2026-12-20",
     "tags": [],
     "category": "Engineering",
     "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/HDB-HUB/Lead-Software-Engineer---Software-Engineering-Manager_JR-10000057327",
     "source": "workday",
     "description": "Lead Software Engineer / Software Engineering Manager at Singapore Public Service. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-sggovterp--job-Paya-Lebar-Quarter--PLQ-2-Principal-Manager-JR-10000008698",
+    "title": "Principal Manager",
+    "company": "Singapore Public Service",
+    "location": "Paya Lebar Quarter -PLQ 2",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/Paya-Lebar-Quarter--PLQ-2/Principal-Manager_JR-10000008698",
+    "source": "workday",
+    "description": "Principal Manager at Singapore Public Service. Apply on the employer Workday careers page."
   },
   {
     "id": "wd-sggovterp--job-HDB-HUB-Software-Engineer--Senior-Principal--JR-10000057323",
@@ -14484,12 +14458,96 @@
     "type": "Permanent",
     "level": "Senior",
     "salary": "Competitive",
-    "posted": "2026-12-19",
+    "posted": "2026-12-20",
     "tags": [],
     "category": "Engineering",
     "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/HDB-HUB/Software-Engineer--Senior-Principal-_JR-10000057323",
     "source": "workday",
     "description": "Software Engineer (Senior/Principal) at Singapore Public Service. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-sggovterp--job-MPA-mTower-Block-Senior-OT-Cyber-Engineer--Cyber-Capability---Engineering--",
+    "title": "Senior/OT Cyber Engineer (Cyber Capability & Engineering)",
+    "company": "Singapore Public Service",
+    "location": "MPA-mTower Block",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MPA-mTower-Block/Senior-OT-Cyber-Engineer--Cyber-Capability---Engineering-_JR-10000035899-1",
+    "source": "workday",
+    "description": "Senior/OT Cyber Engineer (Cyber Capability & Engineering) at Singapore Public Service. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-salesforce--job-United-Kingdom---London-Lead-Salesforce-Instructor---Tableau-and-Marketing-",
+    "title": "Principal Technical Instructor",
+    "company": "Salesforce",
+    "location": "United Kingdom - London",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732",
+    "source": "workday",
+    "description": "Principal Technical Instructor at Salesforce. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-salesforce--job-Australia---Sydney-Chief-Technology-Optimization-Architect-JR367694",
+    "title": "Chief Technology Strategy Architect – Enterprise AI & Data",
+    "company": "Salesforce",
+    "location": "2 Locations",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [
+      "Data"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Chief-Technology-Optimization-Architect_JR367694",
+    "source": "workday",
+    "description": "Chief Technology Strategy Architect – Enterprise AI & Data at Salesforce. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "wd-salesforce--job-Indiana---Remote-Senior-Technical-Architect---Technical-Architect-Director-",
+    "title": "Senior Technical Architect / Technical Architect Director - Data Strategy Delivery (Informatica, Mulesoft, Data360)",
+    "company": "Salesforce",
+    "location": "8 Locations",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Director",
+    "salary": "Competitive",
+    "posted": "2026-12-20",
+    "tags": [
+      "Data"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Remote/Senior-Technical-Architect---Technical-Architect-Director---Data-Foundation-Delivery_JR361479-1",
+    "source": "workday",
+    "description": "Senior Technical Architect / Technical Architect Director - Data Strategy Delivery (Informatica, Mulesoft, Data360) at Salesforce. Apply on the employer Workday careers page."
+  },
+  {
+    "id": "gh-samsara-8382746",
+    "title": "Senior Sales Engineer, France",
+    "company": "Samsara",
+    "location": "Remote - France",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-19",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746",
+    "source": "greenhouse",
+    "description": "Senior Sales Engineer, France at Samsara. Apply directly on the employer career page."
   },
   {
     "id": "wd-sggovterp--job-SLA-REVENUE-HOUSE-LEVEL-14-Manager--AI---Geospatial-Software-Engineering-JR",
@@ -14506,22 +14564,6 @@
     "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/SLA-REVENUE-HOUSE-LEVEL-14/Manager--AI---Geospatial-Software-Engineering_JR-10000057502",
     "source": "workday",
     "description": "Manager, AI & Geospatial Software Engineering at Singapore Public Service. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-sggovterp--job-MPA-mTower-Block-Senior-OT-Cyber-Engineer--Cyber-Capability---Engineering--",
-    "title": "Senior/OT Cyber Engineer (Cyber Capability & Engineering)",
-    "company": "Singapore Public Service",
-    "location": "MPA-mTower Block",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/MPA-mTower-Block/Senior-OT-Cyber-Engineer--Cyber-Capability---Engineering-_JR-10000035899-1",
-    "source": "workday",
-    "description": "Senior/OT Cyber Engineer (Cyber Capability & Engineering) at Singapore Public Service. Apply on the employer Workday careers page."
   },
   {
     "id": "wd-salesforce--job-United-Kingdom---London-Senior-Product-Manager-JR373256",
@@ -14618,58 +14660,6 @@
     "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco-Metro---Remote/Program-Manager_JR371683",
     "source": "workday",
     "description": "Program Manager at Salesforce. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-salesforce--job-Australia---Sydney-Chief-Technology-Optimization-Architect-JR367694",
-    "title": "Chief Technology Strategy Architect – Enterprise AI & Data",
-    "company": "Salesforce",
-    "location": "2 Locations",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "Data"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Chief-Technology-Optimization-Architect_JR367694",
-    "source": "workday",
-    "description": "Chief Technology Strategy Architect – Enterprise AI & Data at Salesforce. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-salesforce--job-Georgia---Atlanta-Lead-Account-Solution-Engineer-JR368103",
-    "title": "Lead Account Solution Engineer",
-    "company": "Salesforce",
-    "location": "Georgia - Atlanta",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Lead-Account-Solution-Engineer_JR368103",
-    "source": "workday",
-    "description": "Lead Account Solution Engineer at Salesforce. Apply on the employer Workday careers page."
-  },
-  {
-    "id": "wd-salesforce--job-Indiana---Remote-Senior-Technical-Architect---Technical-Architect-Director-",
-    "title": "Senior Technical Architect / Technical Architect Director - Data Strategy Delivery (Informatica, Mulesoft, Data360)",
-    "company": "Salesforce",
-    "location": "8 Locations",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Director",
-    "salary": "Competitive",
-    "posted": "2026-12-19",
-    "tags": [
-      "Data"
-    ],
-    "category": "Engineering",
-    "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Remote/Senior-Technical-Architect---Technical-Architect-Director---Data-Foundation-Delivery_JR361479-1",
-    "source": "workday",
-    "description": "Senior Technical Architect / Technical Architect Director - Data Strategy Delivery (Informatica, Mulesoft, Data360) at Salesforce. Apply on the employer Workday careers page."
   },
   {
     "id": "gh-stripe-8477061",
@@ -14804,10 +14794,10 @@
     "description": "Senior Implementation Engineer at Adyen. Apply directly on the employer career page."
   },
   {
-    "id": "gh-affirm-8218344003",
+    "id": "gh-affirm-8218346003",
     "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
     "company": "Affirm",
-    "location": "Remote Spain",
+    "location": "Remote Poland",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -14817,15 +14807,15 @@
       "Infra"
     ],
     "category": "Engineering",
-    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
+    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
     "source": "greenhouse",
     "description": "Senior Site Reliability Engineer (SRE & Platform Reliability) at Affirm. Apply directly on the employer career page."
   },
   {
-    "id": "gh-affirm-7820446003",
+    "id": "gh-affirm-7820448003",
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
     "company": "Affirm",
-    "location": "Remote Spain",
+    "location": "Remote Poland",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -14835,7 +14825,7 @@
       "Backend"
     ],
     "category": "Engineering",
-    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
+    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
     "source": "greenhouse",
     "description": "Senior Software Engineer, Backend (Card Integrations and Payments Experience) at Affirm. Apply directly on the employer career page."
   },
@@ -14858,10 +14848,10 @@
     "description": "Senior Software Engineer, Backend (Code Standards) at Affirm. Apply directly on the employer career page."
   },
   {
-    "id": "gh-affirm-7801371003",
+    "id": "gh-affirm-7801373003",
     "title": "Senior Software Engineer, Backend (Identity International)",
     "company": "Affirm",
-    "location": "Remote Poland",
+    "location": "Remote Spain",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -14871,15 +14861,15 @@
       "Backend"
     ],
     "category": "Engineering",
-    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7801371003",
+    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7801373003",
     "source": "greenhouse",
     "description": "Senior Software Engineer, Backend (Identity International) at Affirm. Apply directly on the employer career page."
   },
   {
-    "id": "gh-affirm-8040404003",
+    "id": "gh-affirm-8040406003",
     "title": "Senior Software Engineer, Backend (PBA - Core)",
     "company": "Affirm",
-    "location": "Remote US",
+    "location": "Remote Canada",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -14889,7 +14879,7 @@
       "Backend"
     ],
     "category": "Engineering",
-    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8040404003",
+    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8040406003",
     "source": "greenhouse",
     "description": "Senior Software Engineer, Backend (PBA - Core) at Affirm. Apply directly on the employer career page."
   },
@@ -14947,10 +14937,10 @@
     "description": "Principal Security Engineer at Block. Apply directly on the employer career page."
   },
   {
-    "id": "gh-block-5498132008",
+    "id": "gh-block-5431394008",
     "title": "Senior iOS Software Engineer, Banking",
     "company": "Block",
-    "location": "Bay Area, CA, United States of America",
+    "location": "Seattle, WA, United States of America",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -14958,7 +14948,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008",
+    "applyUrl": "http://block.xyz/careers/jobs/5431394008?gh_jid=5431394008",
     "source": "greenhouse",
     "description": "Senior iOS Software Engineer, Banking at Block. Apply directly on the employer career page."
   },
@@ -15063,10 +15053,10 @@
     "description": "Senior Software Engineer, Product Platform at Block. Apply directly on the employer career page."
   },
   {
-    "id": "gh-block-5515634008",
+    "id": "gh-block-5515919008",
     "title": "Senior Software Engineer, Service Infrastructure — Compute & Observability",
     "company": "Block",
-    "location": "Bay Area, CA, United States of America",
+    "location": "New York, NY, United States of America",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -15076,7 +15066,7 @@
       "Infra"
     ],
     "category": "Engineering",
-    "applyUrl": "http://block.xyz/careers/jobs/5515634008?gh_jid=5515634008",
+    "applyUrl": "http://block.xyz/careers/jobs/5515919008?gh_jid=5515919008",
     "source": "greenhouse",
     "description": "Senior Software Engineer, Service Infrastructure — Compute & Observability at Block. Apply directly on the employer career page."
   },
@@ -15097,10 +15087,10 @@
     "description": "Staff iOS Software Engineer, Product Platform at Block. Apply directly on the employer career page."
   },
   {
-    "id": "gh-block-5196194008",
+    "id": "gh-block-5196196008",
     "title": "Staff Software Engineer, Cards",
     "company": "Block",
-    "location": "Bay Area, CA, United States of America",
+    "location": "Toronto, Ontario, Canada",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -15108,25 +15098,9 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008",
+    "applyUrl": "http://block.xyz/careers/jobs/5196196008?gh_jid=5196196008",
     "source": "greenhouse",
     "description": "Staff Software Engineer, Cards at Block. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-block-5414624008",
-    "title": "Staff Software Engineer, Financial Platform - Issuing",
-    "company": "Block",
-    "location": "Bay Area, CA, United States of America",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-18",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "http://block.xyz/careers/jobs/5414624008?gh_jid=5414624008",
-    "source": "greenhouse",
-    "description": "Staff Software Engineer, Financial Platform - Issuing at Block. Apply directly on the employer career page."
   },
   {
     "id": "gh-block-5447957008",
@@ -15145,10 +15119,10 @@
     "description": "Staff Software Engineer, Payments Acquiring at Block. Apply directly on the employer career page."
   },
   {
-    "id": "gh-chime-8982114002",
+    "id": "gh-chime-8993859002",
     "title": "Sr. Program Manager, AI and Support Experience Operations",
     "company": "Chime",
-    "location": "San Francisco, CA, USA",
+    "location": "Chicago, IL, USA",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -15156,15 +15130,15 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Program",
-    "applyUrl": "https://boards.greenhouse.io/chime/jobs/8982114002?gh_jid=8982114002",
+    "applyUrl": "https://boards.greenhouse.io/chime/jobs/8993859002?gh_jid=8993859002",
     "source": "greenhouse",
     "description": "Sr. Program Manager, AI and Support Experience Operations at Chime. Apply directly on the employer career page."
   },
   {
-    "id": "gh-brex-8980175002",
+    "id": "gh-brex-8980176002",
     "title": "Staff Product Manager, Growth (Onboarding & Credit)",
     "company": "Brex",
-    "location": "Seattle, Washington, United States",
+    "location": "New York, New York, United States",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -15172,7 +15146,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Product",
-    "applyUrl": "https://www.brex.com/careers/8980175002?gh_jid=8980175002",
+    "applyUrl": "https://www.brex.com/careers/8980176002?gh_jid=8980176002",
     "source": "greenhouse",
     "description": "Staff Product Manager, Growth (Onboarding & Credit) at Brex. Apply directly on the employer career page."
   },
@@ -15223,22 +15197,6 @@
     "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/6494244?t=gh_src=&gh_jid=6494244",
     "source": "greenhouse",
     "description": "Staff Product Designer, App Experience & Vision at Robinhood. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-robinhood-8500641",
-    "title": "Staff Software Engineer",
-    "company": "Robinhood",
-    "location": "Bellevue, WA",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-18",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&gh_jid=8500641",
-    "source": "greenhouse",
-    "description": "Staff Software Engineer at Robinhood. Apply directly on the employer career page."
   },
   {
     "id": "gh-robinhood-7489950",
@@ -15847,22 +15805,6 @@
     "description": "Senior Applied AI Engineer, Enterprise AI at GitLab. Apply directly on the employer career page."
   },
   {
-    "id": "gh-gitlab-8709925002",
-    "title": "Senior Assigned Support Engineer (AMER)",
-    "company": "GitLab",
-    "location": "Remote, Canada; Remote, United States",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-18",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002",
-    "source": "greenhouse",
-    "description": "Senior Assigned Support Engineer (AMER) at GitLab. Apply directly on the employer career page."
-  },
-  {
     "id": "gh-airbnb-8394382",
     "title": "Engineering Manager, External Search & AI Optimization",
     "company": "Airbnb",
@@ -15945,10 +15887,10 @@
     "description": "Senior Data Engineer at Samsara. Apply directly on the employer career page."
   },
   {
-    "id": "gh-samsara-8148638",
+    "id": "gh-samsara-8221852",
     "title": "Senior Manager, Software Engineering, Infrastructure",
     "company": "Samsara",
-    "location": "Remote - US",
+    "location": "Remote - Canada",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -15958,25 +15900,9 @@
       "Infra"
     ],
     "category": "Engineering",
-    "applyUrl": "https://www.samsara.com/company/careers/roles/8148638?gh_jid=8148638",
+    "applyUrl": "https://www.samsara.com/company/careers/roles/8221852?gh_jid=8221852",
     "source": "greenhouse",
     "description": "Senior Manager, Software Engineering, Infrastructure at Samsara. Apply directly on the employer career page."
-  },
-  {
-    "id": "gh-samsara-8382746",
-    "title": "Senior Sales Engineer, France",
-    "company": "Samsara",
-    "location": "Remote - France",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-18",
-    "tags": [],
-    "category": "Engineering",
-    "applyUrl": "https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746",
-    "source": "greenhouse",
-    "description": "Senior Sales Engineer, France at Samsara. Apply directly on the employer career page."
   },
   {
     "id": "gh-samsara-8364980",
@@ -16059,10 +15985,10 @@
     "description": "Chief of Staff to CTO at Dropbox. Apply directly on the employer career page."
   },
   {
-    "id": "gh-dropbox-8328492",
+    "id": "gh-dropbox-8328489",
     "title": "FDE & AI Platform Engineering Manager, Corp IT",
     "company": "Dropbox",
-    "location": "Remote - Canada: Select locations",
+    "location": "Remote - Mexico",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16070,15 +15996,15 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492",
+    "applyUrl": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489",
     "source": "greenhouse",
     "description": "FDE & AI Platform Engineering Manager, Corp IT at Dropbox. Apply directly on the employer career page."
   },
   {
-    "id": "gh-dropbox-8381093",
+    "id": "gh-dropbox-8381092",
     "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
     "company": "Dropbox",
-    "location": "Remote - Canada: Select locations",
+    "location": "Remote - US: Select locations",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16086,7 +16012,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Program",
-    "applyUrl": "https://jobs.dropbox.com/listing/8381093?gh_jid=8381093",
+    "applyUrl": "https://jobs.dropbox.com/listing/8381092?gh_jid=8381092",
     "source": "greenhouse",
     "description": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit at Dropbox. Apply directly on the employer career page."
   },
@@ -16123,10 +16049,10 @@
     "description": "Principal Product Manager, Tigris Agent Cloud at Dropbox. Apply directly on the employer career page."
   },
   {
-    "id": "gh-dropbox-8301489",
+    "id": "gh-dropbox-8301490",
     "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
     "company": "Dropbox",
-    "location": "Remote - US: Select locations",
+    "location": "Remote - Canada: Select locations",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16134,15 +16060,15 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489",
+    "applyUrl": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490",
     "source": "greenhouse",
     "description": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement at Dropbox. Apply directly on the employer career page."
   },
   {
-    "id": "gh-dropbox-8328529",
+    "id": "gh-dropbox-8328519",
     "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
     "company": "Dropbox",
-    "location": "Remote - US: Select locations",
+    "location": "Remote - Mexico",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16150,7 +16076,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+    "applyUrl": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519",
     "source": "greenhouse",
     "description": "Senior Atlassian Cloud Engineer, Jira Service Management at Dropbox. Apply directly on the employer career page."
   },
@@ -16173,10 +16099,10 @@
     "description": "Senior Backend Product Software Engineer at Dropbox. Apply directly on the employer career page."
   },
   {
-    "id": "gh-dropbox-8356939",
+    "id": "gh-dropbox-8356941",
     "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
     "company": "Dropbox",
-    "location": "Remote - Ireland",
+    "location": "Remote - US: Select locations",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16184,15 +16110,15 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+    "applyUrl": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
     "source": "greenhouse",
     "description": "Senior Client Platform Engineer, Endpoint Platform & Automation at Dropbox. Apply directly on the employer career page."
   },
   {
-    "id": "gh-dropbox-8280094",
+    "id": "gh-dropbox-8280093",
     "title": "Senior Corporate Enterprise Platform Engineer, Windows",
     "company": "Dropbox",
-    "location": "Remote - Canada: Select locations",
+    "location": "Remote - US: Select locations",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16200,7 +16126,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
+    "applyUrl": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
     "source": "greenhouse",
     "description": "Senior Corporate Enterprise Platform Engineer, Windows at Dropbox. Apply directly on the employer career page."
   },
@@ -16373,22 +16299,6 @@
     "description": "Principal Presales Engineer, Product Specialist at Twilio. Apply directly on the employer career page."
   },
   {
-    "id": "gh-twilio-8447758",
-    "title": "Principal Product Manager",
-    "company": "Twilio",
-    "location": "Remote - US",
-    "region": "Global",
-    "type": "Permanent",
-    "level": "Senior",
-    "salary": "Competitive",
-    "posted": "2026-12-18",
-    "tags": [],
-    "category": "Product",
-    "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8447758",
-    "source": "greenhouse",
-    "description": "Principal Product Manager at Twilio. Apply directly on the employer career page."
-  },
-  {
     "id": "gh-twilio-8056276",
     "title": "Senior Software Engineer, Identity",
     "company": "Twilio",
@@ -16423,7 +16333,7 @@
     "description": "Staff Data Engineer at Twilio. Apply directly on the employer career page."
   },
   {
-    "id": "gh-twilio-8258589",
+    "id": "gh-twilio-8258581",
     "title": "Staff Machine Learning Engineer",
     "company": "Twilio",
     "location": "Remote - Ontario, Canada (DNU)",
@@ -16434,7 +16344,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Data",
-    "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
+    "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
     "source": "greenhouse",
     "description": "Staff Machine Learning Engineer at Twilio. Apply directly on the employer career page."
   },
@@ -16519,10 +16429,10 @@
     "description": "Lead, Engineering Backup at MongoDB. Apply directly on the employer career page."
   },
   {
-    "id": "gh-mongodb-8300746",
+    "id": "gh-mongodb-8384766",
     "title": "Manager, Client Platform Engineering",
     "company": "MongoDB",
-    "location": "Palo Alto; San Francisco",
+    "location": "Los Angeles; Phoenix; San Diego; Seattle",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16530,9 +16440,25 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Engineering",
-    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8300746",
+    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8384766",
     "source": "greenhouse",
     "description": "Manager, Client Platform Engineering at MongoDB. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-mongodb-8337432",
+    "title": "Manager, Engineering",
+    "company": "MongoDB",
+    "location": "Dublin, Ireland",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8337432",
+    "source": "greenhouse",
+    "description": "Manager, Engineering at MongoDB. Apply directly on the employer career page."
   },
   {
     "id": "gh-mongodb-8360183",
@@ -16649,10 +16575,10 @@
     "description": "Senior Network Engineer at MongoDB. Apply directly on the employer career page."
   },
   {
-    "id": "gh-mongodb-8398697",
+    "id": "gh-mongodb-8398699",
     "title": "Senior Product Manager, Analytics Engine",
     "company": "MongoDB",
-    "location": "New York City; United States",
+    "location": "Montreal; Quebec; Toronto",
     "region": "Global",
     "type": "Permanent",
     "level": "Senior",
@@ -16660,7 +16586,7 @@
     "posted": "2026-12-18",
     "tags": [],
     "category": "Data",
-    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8398697",
+    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8398699",
     "source": "greenhouse",
     "description": "Senior Product Manager, Analytics Engine at MongoDB. Apply directly on the employer career page."
   },
@@ -16713,5 +16639,89 @@
     "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8440513",
     "source": "greenhouse",
     "description": "Senior Product Security Engineer, Assessments at MongoDB. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-mongodb-8412225",
+    "title": "Senior Program Manager",
+    "company": "MongoDB",
+    "location": "United States",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8412225",
+    "source": "greenhouse",
+    "description": "Senior Program Manager at MongoDB. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-mongodb-8213746",
+    "title": "Senior Project Manager - Professional Services",
+    "company": "MongoDB",
+    "location": "California; Colorado; Washington",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Program",
+    "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8213746",
+    "source": "greenhouse",
+    "description": "Senior Project Manager - Professional Services at MongoDB. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-datadog-8500618",
+    "title": "Manager I, Engineering – Runtime Security Sensor",
+    "company": "Datadog",
+    "location": "Paris, France",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [
+      "Security"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://careers.datadoghq.com/detail/8500618/?gh_jid=8500618",
+    "source": "greenhouse",
+    "description": "Manager I, Engineering – Runtime Security Sensor at Datadog. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-datadog-8501791",
+    "title": "Staff Software Engineer - Infrastructure Experiences",
+    "company": "Datadog",
+    "location": "New York, New York, USA",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [
+      "Infra"
+    ],
+    "category": "Engineering",
+    "applyUrl": "https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791",
+    "source": "greenhouse",
+    "description": "Staff Software Engineer - Infrastructure Experiences at Datadog. Apply directly on the employer career page."
+  },
+  {
+    "id": "gh-scaleai-4733702005",
+    "title": "Engineering Manager, Customer Platform (GenAI)",
+    "company": "Scale AI",
+    "location": "New York, NY",
+    "region": "Global",
+    "type": "Permanent",
+    "level": "Senior",
+    "salary": "Competitive",
+    "posted": "2026-12-18",
+    "tags": [],
+    "category": "Engineering",
+    "applyUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4733702005",
+    "source": "greenhouse",
+    "description": "Engineering Manager, Customer Platform (GenAI) at Scale AI. Apply directly on the employer career page."
   }
 ]
